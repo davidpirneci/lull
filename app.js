@@ -1,7 +1,7 @@
 /* lull: a distraction-free player for music you choose.
  * No backend, no analytics. Library metadata lives in localStorage,
  * local audio files live in IndexedDB, YouTube items stream through the
- * privacy-enhanced (youtube-nocookie) embed.
+ * youtube.com embed (nocookie with ?yt=nocookie).
  */
 (() => {
   'use strict';
@@ -164,6 +164,9 @@
     s.src = 'https://www.youtube.com/iframe_api';
     document.head.appendChild(s);
   });
+  // Player host: youtube.com everywhere (David's choice). Android pauses the private youtube-nocookie player
+  // in the background, while youtube.com keeps going (tested on a Galaxy Z Fold 7). ?yt=nocookie switches back.
+  const YT_COM = new URLSearchParams(location.search).get('yt') !== 'nocookie';
   const ytEngine = {
     async load(item, autoplay, startAt = 0) {
       await loadYtApi();
@@ -171,8 +174,7 @@
         // The player object exists before it is ready; anything else that loads meanwhile waits on ytPlayerReady.
         ytPlayerReady = new Promise((resolve) => {
           ytPlayer = new YT.Player('yt', {
-            // ?yt=com switches to the regular youtube.com host (for testing; nocookie is the private default)
-            host: new URLSearchParams(location.search).get('yt') === 'com' ? 'https://www.youtube.com' : 'https://www.youtube-nocookie.com',
+            host: YT_COM ? 'https://www.youtube.com' : 'https://www.youtube-nocookie.com',
             videoId: item.ref,
             playerVars: { autoplay: 0, controls: 0, disablekb: 1, fs: 0, iv_load_policy: 3, rel: 0, playsinline: 1, start: Math.floor(startAt), origin: location.origin, enablejsapi: 1, cc_load_policy: 0 },
             events: {

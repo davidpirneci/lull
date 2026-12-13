@@ -36,7 +36,7 @@ Opening `index.html` straight from disk (`file://`) works for local files, but Y
 
 The compass button (or **D**) opens Discover. It lists new long mixes from hand-picked calm channels, grouped by station: focus, macroblank, minecraft, calm and classical. Tap a mix to play it (it's added to your library under its station), or press **+** to keep it for later.
 
-There's no search and no API key. A GitHub Action (`.github/workflows/feed.yml`) runs daily at 05:17 UTC. It reads each channel's public YouTube RSS feed and keeps only videos of 20 minutes or longer that can be embedded. It skips Shorts, live streams and titles with words from the mute list (phonk, nightcore, sped up, remix, lyrics…), then commits `feed.json` and asks Pages to rebuild. To change the channels, edit `feed/sources.json` and push: the feed rebuilds right away. You can also run it by hand from the repo's Actions tab ("Discover feed" → Run workflow).
+There's no search and no API key. A GitHub Action (`.github/workflows/feed.yml`) runs daily at 05:17 UTC. It reads each channel's public YouTube RSS feed and checks lengths on the channel's Videos tab. It keeps only videos of 20 minutes or longer and skips Shorts, live streams and titles with words from the mute list (phonk, nightcore, sped up, remix, 24/7…), then commits `feed.json` and asks Pages to rebuild. To change the channels, edit `feed/sources.json` and push: the feed rebuilds right away. You can also run it by hand from the repo's Actions tab ("Discover feed" → Run workflow).
 
 ### Phones: what to expect
 

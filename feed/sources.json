@@ -3,7 +3,7 @@
   "minMinutes": 20,
   "perChannel": 6,
   "maxItems": 150,
-  "mute": ["phonk", "nightcore", "sped up", "speed up", "slowed + reverb", "reaction", "lyrics", "lyric video", "remix", "bass boosted", "8d audio", "#shorts", "trailer", "teaser", "drill", "trap", "edm", "gym", "workout", "hype", "rage"],
+  "mute": ["phonk", "nightcore", "sped up", "speed up", "slowed + reverb", "reaction", "with lyrics", "(lyrics)", "lyric video", "remix", "bass boosted", "8d audio", "#shorts", "trailer", "teaser", "drill", "trap", "edm", "gym", "workout", "hype", "rage", "24/7", "24 7", "live stream", "livestream"],
   "stations": {
     "focus": [
       { "name": "Lucid State", "id": "UCkrpBFL5miFV1x6f3f07sMg" },

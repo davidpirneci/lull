@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- YouTube embeds need a Referer (no-referrer = "Video unavailable", error 153). This sends only the origin cross-site. -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0a0b0d">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="lull">
+  <title>lull</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22none%22 stroke=%22%23c9a66b%22 stroke-width=%222%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23c9a66b%22/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Optional video backdrop (YouTube items only) -->
+  <div id="video-layer" aria-hidden="true"><div id="yt"></div></div>
+  <!-- Artwork (YouTube thumbnail) shown in full after a while of no input -->
+  <div id="art" aria-hidden="true"><img id="art-bg" alt=""><img id="art-img" alt=""></div>
+  <div id="backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div id="grain" aria-hidden="true"></div>
+  <audio id="audio" preload="metadata"></audio>
+
+  <header class="chrome top">
+    <span class="brand" aria-hidden="true">lull</span>
+    <div class="top-actions">
+      <span id="timer-display" class="timer-display" role="timer" hidden></span>
+      <button id="btn-add" class="icon-btn" title="Add music (A)" aria-label="Add music">
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <button id="btn-library" class="icon-btn" title="Library (L)" aria-label="Library">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <button id="cover" class="cover" title="Focus view (Z)" aria-label="Focus view"><img id="cover-img" alt=""></button>
+    <p id="now-tag" class="now-tag"></p>
+    <h1 id="now-title" class="now-title">Add some music to begin</h1>
+    <p id="now-sub" class="now-sub"></p>
+    <div class="transport">
+      <button id="btn-prev" class="round small" title="Previous (P)" aria-label="Previous"></button>
+      <button id="btn-play" class="round big" title="Play / pause (Space)" aria-label="Play"></button>
+      <button id="btn-next" class="round small" title="Next (N)" aria-label="Next"></button>
+    </div>
+    <div class="progress-wrap">
+      <span id="t-cur">0:00</span>
+      <div id="progress" class="progress" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="-1"><div id="progress-fill"></div></div>
+      <span id="t-dur">0:00</span>
+    </div>
+  </main>
+
+  <nav class="chrome bottom" aria-label="Stations">
+    <div id="stations" class="stations"></div>
+    <button id="btn-settings" class="icon-btn" title="Sound and focus settings" aria-label="Settings" aria-expanded="false" aria-controls="settings">
+      <svg viewBox="0 0 24 24"><path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/></svg>
+    </button>
+  </nav>
+
+  <div id="scrim" class="scrim" hidden></div>
+
+  <!-- Settings sheet -->
+  <section id="settings" class="sheet settings" hidden aria-label="Settings">
+    <div class="grabber" aria-hidden="true"></div>
+    <div class="row" id="row-vol">
+      <span class="label">Volume</span>
+      <input id="vol" type="range" min="0" max="100" value="80" aria-label="Music volume">
+    </div>
+    <div class="row">
+      <span class="label">Brown noise</span>
+      <input id="noise-vol" type="range" min="0" max="100" value="35" aria-label="Noise volume">
+      <button id="btn-noise" class="pill toggle" aria-pressed="false">off</button>
+    </div>
+    <div class="row">
+      <span class="label">Focus timer</span>
+      <div class="seg" id="timer-seg" role="group" aria-label="Focus timer">
+        <button data-min="0">off</button><button data-min="25">25</button><button data-min="50">50</button><button data-min="90">90</button>
+      </div>
+      <button id="btn-timer" hidden></button>
+    </div>
+    <div class="toggles">
+      <button id="btn-shuffle" class="pill toggle" title="Shuffle (S)">shuffle</button>
+      <button id="btn-video" class="pill toggle" title="Video backdrop (V)">video</button>
+      <button id="btn-awake" class="pill toggle" title="Keep the screen on">screen on</button>
+      <button id="btn-full" class="pill" title="Fullscreen (F)">fullscreen</button>
+    </div>
+    <p class="hint" id="settings-hint"></p>
+  </section>
+
+  <!-- Library -->
+  <aside id="library" class="sheet drawer" hidden aria-label="Library">
+    <div class="grabber" aria-hidden="true"></div>
+    <div class="drawer-head">
+      <h2>Library</h2>
+      <button class="icon-btn close" data-close="library" aria-label="Close">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div id="tag-filter" class="chips"></div>
+    <ul id="lib-list" class="lib-list"></ul>
+    <div class="drawer-foot">
+      <button id="btn-export" class="pill">export</button>
+      <label class="pill file-btn">import<input id="import-file" type="file" accept="application/json" hidden></label>
+      <button id="btn-restore" class="pill" title="Re-add any preset mixes you removed">restore presets</button>
+    </div>
+  </aside>
+
+  <!-- Add -->
+  <div id="add" class="modal" hidden>
+    <div class="modal-card sheet-like">
+      <div class="drawer-head">
+        <h2>Add music</h2>
+        <button class="icon-btn close" data-close="add" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <label class="field">Station
+        <input id="add-tag" type="text" placeholder="focus, relax, deep work…" list="tag-suggestions" autocapitalize="off" autocomplete="off">
+        <datalist id="tag-suggestions"></datalist>
+      </label>
+      <label class="field">YouTube links, one per line
+        <textarea id="add-yt" rows="4" placeholder="https://www.youtube.com/watch?v=…" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+      </label>
+      <button id="btn-add-yt" class="solid">Add links</button>
+      <div class="divider"><span>or</span></div>
+      <label class="dropzone" id="dropzone">
+        Drop audio files here, or tap to pick
+        <input id="add-files" type="file" accept="audio/*" multiple hidden>
+      </label>
+      <p id="add-status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

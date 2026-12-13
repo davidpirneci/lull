@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:34:21.530Z",
+ "updated": "2026-12-13T10:38:38.203Z",
  "items": [
   {
    "id": "OKXjUPo8dvo",
@@ -8,8 +8,7 @@
    "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
    "station": "focus",
    "published": "2026-12-13T07:32:23+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 75
   },
   {
    "id": "zQhh3SoVAd8",
@@ -18,18 +17,7 @@
    "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
    "station": "minecraft",
    "published": "2026-12-12T17:16:06+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "ha0GuyBBgo4",
-   "title": "DREAD — Dark Winter Ambient Music",
-   "channel": "Ambient Outpost",
-   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
-   "station": "focus",
-   "published": "2026-12-12T14:46:26+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 670
   },
   {
    "id": "j_9MgUyl8_4",
@@ -38,8 +26,16 @@
    "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
    "station": "focus",
    "published": "2026-12-12T13:02:39+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
+  },
+  {
+   "id": "gtmlHMnFhcs",
+   "title": "The Library of the Sunlit Nave | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-12T11:00:17+00:00",
+   "mins": 209
   },
   {
    "id": "Jyrw-DRYmWM",
@@ -48,18 +44,7 @@
    "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
    "station": "focus",
    "published": "2026-12-12T07:51:34+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "So9Da9YtF1Y",
-   "title": "Deep Work Music 24/7 — Blue Hours to Code, Study & Work Into the Night",
-   "channel": "MERSO",
-   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
-   "station": "calm",
-   "published": "2026-12-11T14:41:51+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 74
   },
   {
    "id": "mkK79PIjFtc",
@@ -68,8 +53,7 @@
    "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
    "station": "focus",
    "published": "2026-12-11T13:56:21+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 123
   },
   {
    "id": "BzXCzLo_oJM",
@@ -78,8 +62,7 @@
    "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
    "station": "classical",
    "published": "2026-12-11T13:06:10+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 112
   },
   {
    "id": "QkdBh6pCxI8",
@@ -88,18 +71,7 @@
    "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
    "station": "focus",
    "published": "2026-12-11T13:02:36+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "VV-yAcqRSK8",
-   "title": "THE RESTRICTED VALLEY — Dark Forest Ambient Music",
-   "channel": "Ambient Outpost",
-   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
-   "station": "focus",
-   "published": "2026-12-11T12:00:44+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 126
   },
   {
    "id": "HkrobOgCeWg",
@@ -108,8 +80,16 @@
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
    "published": "2026-12-11T12:00:16+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 63
+  },
+  {
+   "id": "iWY16FG3jgY",
+   "title": "The Library of Twin Columns | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-11T11:00:20+00:00",
+   "mins": 191
   },
   {
    "id": "gyQ4Bmjj2tk",
@@ -118,8 +98,7 @@
    "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
    "station": "focus",
    "published": "2026-12-11T07:32:28+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 76
   },
   {
    "id": "qAOzk1GISio",
@@ -128,8 +107,7 @@
    "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
    "station": "calm",
    "published": "2026-12-10T23:59:49+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
   },
   {
    "id": "61zAt07N5us",
@@ -138,8 +116,7 @@
    "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
    "station": "minecraft",
    "published": "2026-12-10T19:03:00+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 517
   },
   {
    "id": "M-EADSCKNE8",
@@ -148,18 +125,16 @@
    "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
    "station": "focus",
    "published": "2026-12-10T13:07:33+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 121
   },
   {
-   "id": "DPjyCH8hRQw",
-   "title": "BORDER PATROL | Sci-Fi Winter Ambient Music",
-   "channel": "Ambient Outpost",
-   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
-   "station": "focus",
-   "published": "2026-12-10T12:37:59+00:00",
-   "mins": null,
-   "unverified": true
+   "id": "ez3UMuK7gD8",
+   "title": "The Library of Distant Meridians | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-10T11:00:12+00:00",
+   "mins": 209
   },
   {
    "id": "rfYoCV1CjbI",
@@ -168,8 +143,7 @@
    "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
    "station": "focus",
    "published": "2026-12-10T07:32:25+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 75
   },
   {
    "id": "0r9sQ_A_OR8",
@@ -178,8 +152,7 @@
    "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
    "station": "classical",
    "published": "2026-12-09T14:20:11+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 135
   },
   {
    "id": "4Xb2-9_J0FY",
@@ -188,18 +161,7 @@
    "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
    "station": "focus",
    "published": "2026-12-09T13:56:27+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "C2CxAO25aIE",
-   "title": "THE WINTER OUTPOST — Winter Ambient Music for Deep Focus",
-   "channel": "Ambient Outpost",
-   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
-   "station": "focus",
-   "published": "2026-12-09T13:39:02+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 121
   },
   {
    "id": "9HLIcsDEuHE",
@@ -208,8 +170,7 @@
    "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
    "station": "focus",
    "published": "2026-12-09T13:09:37+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 123
   },
   {
    "id": "0dDUasEb4gE",
@@ -218,8 +179,7 @@
    "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
    "station": "calm",
    "published": "2026-12-09T12:03:54+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 110
   },
   {
    "id": "x9Hi2M364tE",
@@ -228,8 +188,16 @@
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
    "published": "2026-12-09T12:00:00+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 134
+  },
+  {
+   "id": "eL5vCQCEUAk",
+   "title": "The Library of the Open Page | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-09T11:00:07+00:00",
+   "mins": 187
   },
   {
    "id": "977UgXCWFog",
@@ -238,8 +206,7 @@
    "channelId": "UClgFS59KISpW3fPprHJF0Yw",
    "station": "calm",
    "published": "2026-12-09T10:44:49+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 168
   },
   {
    "id": "wsFWVrV3rK4",
@@ -248,8 +215,7 @@
    "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
    "station": "focus",
    "published": "2026-12-09T07:51:25+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 75
   },
   {
    "id": "HsPy5tc-SWg",
@@ -258,8 +224,7 @@
    "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
    "station": "minecraft",
    "published": "2026-12-08T16:22:53+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 499
   },
   {
    "id": "K0JcyrHN__A",
@@ -268,18 +233,16 @@
    "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
    "station": "focus",
    "published": "2026-12-08T13:11:18+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 125
   },
   {
-   "id": "_kla6sZKvcA",
-   "title": "DEEP SPACE | Spaceship Cockpit Ambience | Sci-Fi Focus & Sleep 24/7",
-   "channel": "Ambient Outpost",
-   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
-   "station": "focus",
-   "published": "2026-12-08T10:56:18+00:00",
-   "mins": null,
-   "unverified": true
+   "id": "k3Jv6OA9DlM",
+   "title": "The Library of Golden Afternoons | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-08T11:00:32+00:00",
+   "mins": 195
   },
   {
    "id": "wTfNAqgeAWQ",
@@ -288,8 +251,7 @@
    "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
    "station": "focus",
    "published": "2026-12-08T07:34:22+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 76
   },
   {
    "id": "VUTPQYQYUjY",
@@ -298,8 +260,7 @@
    "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
    "station": "focus",
    "published": "2026-12-07T15:16:23+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
   },
   {
    "id": "5rdCObH1wiA",
@@ -308,8 +269,7 @@
    "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
    "station": "focus",
    "published": "2026-12-07T13:56:15+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 123
   },
   {
    "id": "fLA1tBAC4mM",
@@ -318,8 +278,7 @@
    "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
    "station": "focus",
    "published": "2026-12-07T13:07:10+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
   },
   {
    "id": "SpYCLHJdKFM",
@@ -328,18 +287,7 @@
    "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
    "station": "classical",
    "published": "2026-12-07T13:00:14+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "-xbkaForF3o",
-   "title": "The Kind of Music That Makes You Want to Code — Live 24/7",
-   "channel": "Chill Music Lab",
-   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-   "station": "calm",
-   "published": "2026-12-07T13:00:00+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 117
   },
   {
    "id": "1wXbtME7VQQ",
@@ -348,8 +296,7 @@
    "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
    "station": "minecraft",
    "published": "2026-12-07T12:00:02+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 660
   },
   {
    "id": "dWbGK8OsFEY",
@@ -358,8 +305,16 @@
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
    "published": "2026-12-07T12:00:02+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
+  },
+  {
+   "id": "stEP0qq1aTg",
+   "title": "The Library of Open Skies | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-07T11:00:30+00:00",
+   "mins": 203
   },
   {
    "id": "y7ge3cjzcl4",
@@ -368,18 +323,7 @@
    "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
    "station": "minecraft",
    "published": "2026-12-07T04:58:44+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "Z6cHzdciti8",
-   "title": "Silvio Capeccia - Per te",
-   "channel": "HALIDONMUSIC",
-   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "station": "classical",
-   "published": "2026-12-06T12:00:04+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 568
   },
   {
    "id": "fA0bRsYXUpQ",
@@ -388,8 +332,7 @@
    "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
    "station": "focus",
    "published": "2026-12-05T13:57:00+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 126
   },
   {
    "id": "ZqNb32CoR48",
@@ -398,8 +341,7 @@
    "channelId": "UC5c8xw-NuFFfwjAtGKCjMuQ",
    "station": "macroblank",
    "published": "2026-12-04T19:10:36+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 58
   },
   {
    "id": "XM8npc74D3s",
@@ -408,8 +350,7 @@
    "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
    "station": "minecraft",
    "published": "2026-12-04T16:29:41+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 558
   },
   {
    "id": "BSKq-1Trkos",
@@ -418,8 +359,7 @@
    "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
    "station": "calm",
    "published": "2026-12-04T15:14:04+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 174
   },
   {
    "id": "CO91fgjFOHY",
@@ -428,8 +368,7 @@
    "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
    "station": "focus",
    "published": "2026-12-04T13:57:56+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 128
   },
   {
    "id": "0xyOF-bq_uI",
@@ -438,8 +377,7 @@
    "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
    "station": "classical",
    "published": "2026-12-04T13:00:18+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 132
   },
   {
    "id": "A4zMh0Z6rdo",
@@ -448,8 +386,7 @@
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
    "published": "2026-12-04T12:00:12+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 100
   },
   {
    "id": "uIwByPKcnjM",
@@ -458,18 +395,16 @@
    "channelId": "UClgFS59KISpW3fPprHJF0Yw",
    "station": "calm",
    "published": "2026-12-04T11:30:09+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 180
   },
   {
-   "id": "k_MSoLHtk1Q",
-   "title": "for a mind that finally has room to think | string quartet for deep focus",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-03T11:00:04+00:00",
-   "mins": null,
-   "unverified": true
+   "id": "BKz1-OghUOw",
+   "title": "Deep Work Music - Ambient Focus Beats For Deep Concentration & Ultimate Productivity",
+   "channel": "Deep Citadel",
+   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
+   "station": "focus",
+   "published": "2026-12-03T13:56:42+00:00",
+   "mins": 126
   },
   {
    "id": "2r9k0Os8zQQ",
@@ -478,8 +413,7 @@
    "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
    "station": "minecraft",
    "published": "2026-12-02T18:08:38+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 531
   },
   {
    "id": "TiYQdSs7sV0",
@@ -488,8 +422,7 @@
    "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
    "station": "calm",
    "published": "2026-12-02T17:03:07+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
   },
   {
    "id": "iFmQxeSgSTc",
@@ -498,8 +431,7 @@
    "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
    "station": "calm",
    "published": "2026-12-02T14:20:08+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 132
   },
   {
    "id": "sRzszzNbFLk",
@@ -508,8 +440,7 @@
    "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
    "station": "classical",
    "published": "2026-12-02T13:00:06+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 178
   },
   {
    "id": "YfB-fB4xSbQ",
@@ -518,28 +449,7 @@
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
    "published": "2026-12-02T12:00:15+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "dPeRgh_LEKs",
-   "title": "for the one book you keep coming back to | string quartet for deep focus",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-02T11:00:26+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "5nA3C7N_Trw",
-   "title": "Deep Work Music For Arctic Ocean Desk | Focus Music & Study Music For Deep Concentration",
-   "channel": "Deep Citadel",
-   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
-   "station": "focus",
-   "published": "2026-12-02T07:16:39+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 310
   },
   {
    "id": "y6m-6BE2YW8",
@@ -548,8 +458,16 @@
    "channelId": "UClgFS59KISpW3fPprHJF0Yw",
    "station": "calm",
    "published": "2026-12-01T14:48:03+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 176
+  },
+  {
+   "id": "W8Yfn5Ohsmk",
+   "title": "THE EMPTY STATION — Ambient Music from the Far Coast",
+   "channel": "Ambient Outpost",
+   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
+   "station": "focus",
+   "published": "2026-11-30T15:48:28+00:00",
+   "mins": 240
   },
   {
    "id": "qImXAhdpTfM",
@@ -558,18 +476,7 @@
    "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
    "station": "classical",
    "published": "2026-11-30T13:00:37+00:00",
-   "mins": null,
-   "unverified": true
-  },
-  {
-   "id": "Jhn5H2tIDi4",
-   "title": "24/7 Coding Music — Stay Focused, Code Without Distractions | No AI Music",
-   "channel": "Chill Music Lab",
-   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-   "station": "calm",
-   "published": "2026-11-30T12:39:26+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 152
   },
   {
    "id": "qgunQk857Xk",
@@ -578,8 +485,16 @@
    "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
    "station": "calm",
    "published": "2026-11-30T12:00:22+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 239
+  },
+  {
+   "id": "H-VAlWpW22E",
+   "title": "4 Hours of Warm Classical Music by the Fire | with video of a crackling fireplace",
+   "channel": "HALIDONMUSIC",
+   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
+   "station": "classical",
+   "published": "2026-11-30T12:00:11+00:00",
+   "mins": 252
   },
   {
    "id": "fVGmpl85BW0",
@@ -588,8 +503,7 @@
    "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
    "station": "minecraft",
    "published": "2026-11-30T12:00:03+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 660
   },
   {
    "id": "9cPwzlF6JsI",
@@ -598,8 +512,7 @@
    "channelId": "UCiNpDDZ51Yz5qjma43107wg",
    "station": "calm",
    "published": "2026-11-30T08:00:09+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 122
   },
   {
    "id": "gH7hGl6QrSg",
@@ -608,8 +521,7 @@
    "channelId": "UClgFS59KISpW3fPprHJF0Yw",
    "station": "calm",
    "published": "2026-11-27T13:45:59+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 180
   },
   {
    "id": "89tsZP_Q9jk",
@@ -618,8 +530,16 @@
    "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
    "station": "calm",
    "published": "2026-11-27T12:24:12+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
+  },
+  {
+   "id": "oW_c_tY5aMA",
+   "title": "Pomodoro 50/10 Timer — Music for Coding & Hacking | No AI Music",
+   "channel": "Chill Music Lab",
+   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+   "station": "calm",
+   "published": "2026-11-24T12:25:31+00:00",
+   "mins": 180
   },
   {
    "id": "DBQGyilyLgA",
@@ -628,8 +548,16 @@
    "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
    "station": "calm",
    "published": "2026-11-23T19:16:55+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
+  },
+  {
+   "id": "5eDTQA1q9C4",
+   "title": "THE RED ARRAY — Dark Ambient Music for the Long Winter Shift",
+   "channel": "Ambient Outpost",
+   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
+   "station": "focus",
+   "published": "2026-11-23T15:51:29+00:00",
+   "mins": 240
   },
   {
    "id": "gLJm_IBfpxk",
@@ -638,8 +566,7 @@
    "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
    "station": "minecraft",
    "published": "2026-11-23T12:00:33+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 660
   },
   {
    "id": "tRawQPTCxbQ",
@@ -648,8 +575,7 @@
    "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
    "station": "calm",
    "published": "2026-11-23T12:00:28+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 238
   },
   {
    "id": "jFcNXm0jisE",
@@ -658,8 +584,34 @@
    "channelId": "UClgFS59KISpW3fPprHJF0Yw",
    "station": "calm",
    "published": "2026-11-22T11:00:37+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 180
+  },
+  {
+   "id": "zMrN2gTTTPA",
+   "title": "Make Your Next Move Count — Motivational Music for Work | No AI Music",
+   "channel": "Chill Music Lab",
+   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+   "station": "calm",
+   "published": "2026-11-19T12:04:00+00:00",
+   "mins": 103
+  },
+  {
+   "id": "wy-bClT-f60",
+   "title": "Deep Work Music — Late Night Rain to Code, Study & Work Till Morning",
+   "channel": "MERSO",
+   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
+   "station": "calm",
+   "published": "2026-11-18T12:00:07+00:00",
+   "mins": 180
+  },
+  {
+   "id": "ZEw9muuzzJc",
+   "title": "INTERCEPT — Ambient Music from a Secret Soviet Listening Post",
+   "channel": "Ambient Outpost",
+   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
+   "station": "focus",
+   "published": "2026-11-16T15:52:18+00:00",
+   "mins": 240
   },
   {
    "id": "vGaZXoBnnyQ",
@@ -668,8 +620,7 @@
    "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
    "station": "calm",
    "published": "2026-11-16T12:00:06+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 234
   },
   {
    "id": "iCBKtr0PYgY",
@@ -678,8 +629,7 @@
    "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
    "station": "minecraft",
    "published": "2026-11-16T12:00:05+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 660
   },
   {
    "id": "HvNonNc5Oxg",
@@ -688,8 +638,7 @@
    "channelId": "UCiNpDDZ51Yz5qjma43107wg",
    "station": "calm",
    "published": "2026-11-16T08:00:07+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 124
   },
   {
    "id": "tbsT4nsT5mk",
@@ -698,8 +647,16 @@
    "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
    "station": "calm",
    "published": "2026-11-12T19:22:17+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
+  },
+  {
+   "id": "YaDIszMS7No",
+   "title": "THE SILENT FIELD — Dark Ambient Music from a Frozen Wasteland",
+   "channel": "Ambient Outpost",
+   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
+   "station": "focus",
+   "published": "2026-11-09T15:53:37+00:00",
+   "mins": 240
   },
   {
    "id": "hZp6yTZ7Gus",
@@ -708,8 +665,7 @@
    "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
    "station": "calm",
    "published": "2026-11-09T12:00:13+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 234
   },
   {
    "id": "0ufFf9_AP5A",
@@ -718,8 +674,7 @@
    "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
    "station": "minecraft",
    "published": "2026-11-09T12:00:01+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 660
   },
   {
    "id": "v0HLvoU1ZlA",
@@ -728,8 +683,16 @@
    "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
    "station": "calm",
    "published": "2026-11-05T19:08:15+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
+  },
+  {
+   "id": "w3X_1OPF0Fw",
+   "title": "FOREST WATCH — Keeper of the Deep | Dark Ambient Music",
+   "channel": "Ambient Outpost",
+   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
+   "station": "focus",
+   "published": "2026-11-02T15:48:41+00:00",
+   "mins": 240
   },
   {
    "id": "eZ6TL5dtCLE",
@@ -738,8 +701,7 @@
    "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
    "station": "minecraft",
    "published": "2026-11-02T12:00:31+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 660
   },
   {
    "id": "MCbv_RIBJqU",
@@ -748,8 +710,7 @@
    "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
    "station": "calm",
    "published": "2026-11-02T12:00:19+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 234
   },
   {
    "id": "FDLJj5prBx4",
@@ -758,8 +719,7 @@
    "channelId": "UCiNpDDZ51Yz5qjma43107wg",
    "station": "calm",
    "published": "2026-11-02T08:00:06+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
   },
   {
    "id": "Q7EN5z9Askc",
@@ -768,8 +728,7 @@
    "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
    "station": "calm",
    "published": "2026-10-26T19:17:50+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
   },
   {
    "id": "L_-Wo1uBayk",
@@ -778,8 +737,7 @@
    "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
    "station": "calm",
    "published": "2026-10-26T12:00:15+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 227
   },
   {
    "id": "bRmxFj7oBqU",
@@ -788,8 +746,7 @@
    "channelId": "UCiNpDDZ51Yz5qjma43107wg",
    "station": "calm",
    "published": "2026-10-19T07:00:07+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 120
   },
   {
    "id": "uqnY7Xsy1vk",
@@ -798,8 +755,7 @@
    "channelId": "UC5c8xw-NuFFfwjAtGKCjMuQ",
    "station": "macroblank",
    "published": "2026-10-09T15:13:32+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 48
   },
   {
    "id": "3Buh0dEmhbM",
@@ -808,8 +764,7 @@
    "channelId": "UCiNpDDZ51Yz5qjma43107wg",
    "station": "calm",
    "published": "2026-10-05T07:00:10+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 122
   },
   {
    "id": "PRGjvbhvbsE",
@@ -818,8 +773,7 @@
    "channelId": "UCiNpDDZ51Yz5qjma43107wg",
    "station": "calm",
    "published": "2026-09-21T07:00:22+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 123
   },
   {
    "id": "wgtjTvGgktw",
@@ -828,8 +782,7 @@
    "channelId": "UC94bNixwZc9pMsahvAk02lw",
    "station": "minecraft",
    "published": "2026-09-14T13:53:08+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 60
   },
   {
    "id": "ObrZov3VJ48",
@@ -838,8 +791,7 @@
    "channelId": "UC5c8xw-NuFFfwjAtGKCjMuQ",
    "station": "macroblank",
    "published": "2026-09-04T15:37:03+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 53
   },
   {
    "id": "71AmOjWFCq0",
@@ -848,8 +800,7 @@
    "channelId": "UC5c8xw-NuFFfwjAtGKCjMuQ",
    "station": "macroblank",
    "published": "2026-07-30T09:05:26+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 561
   },
   {
    "id": "l7TfBaWZVbQ",
@@ -858,8 +809,7 @@
    "channelId": "UC5c8xw-NuFFfwjAtGKCjMuQ",
    "station": "macroblank",
    "published": "2026-07-30T09:05:19+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 583
   },
   {
    "id": "zKdnyOFPRHU",
@@ -868,8 +818,7 @@
    "channelId": "UC5c8xw-NuFFfwjAtGKCjMuQ",
    "station": "macroblank",
    "published": "2026-06-19T15:48:00+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 58
   },
   {
    "id": "rFRpnSxTWR0",
@@ -878,8 +827,7 @@
    "channelId": "UC94bNixwZc9pMsahvAk02lw",
    "station": "minecraft",
    "published": "2025-10-14T15:19:41+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 78
   },
   {
    "id": "5DxJIXbWmPQ",
@@ -888,8 +836,7 @@
    "channelId": "UC94bNixwZc9pMsahvAk02lw",
    "station": "minecraft",
    "published": "2025-04-15T00:26:51+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 180
   },
   {
    "id": "has-mJCrbY0",
@@ -898,8 +845,7 @@
    "channelId": "UC94bNixwZc9pMsahvAk02lw",
    "station": "minecraft",
    "published": "2025-04-08T13:37:00+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 420
   },
   {
    "id": "LeoC6AX2RjQ",
@@ -908,8 +854,7 @@
    "channelId": "UC94bNixwZc9pMsahvAk02lw",
    "station": "minecraft",
    "published": "2025-04-02T13:00:27+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 60
   },
   {
    "id": "vCTRNKPJr40",
@@ -918,14 +863,445 @@
    "channelId": "UC94bNixwZc9pMsahvAk02lw",
    "station": "minecraft",
    "published": "2025-03-29T19:58:56+00:00",
-   "mins": null,
-   "unverified": true
+   "mins": 180
   }
  ],
  "checked": {
+  "OKXjUPo8dvo": {
+   "mins": 75,
+   "ok": true
+  },
+  "Jyrw-DRYmWM": {
+   "mins": 74,
+   "ok": true
+  },
+  "gyQ4Bmjj2tk": {
+   "mins": 76,
+   "ok": true
+  },
+  "rfYoCV1CjbI": {
+   "mins": 75,
+   "ok": true
+  },
+  "wsFWVrV3rK4": {
+   "mins": 75,
+   "ok": true
+  },
+  "wTfNAqgeAWQ": {
+   "mins": 76,
+   "ok": true
+  },
+  "j_9MgUyl8_4": {
+   "mins": 120,
+   "ok": true
+  },
+  "QkdBh6pCxI8": {
+   "mins": 126,
+   "ok": true
+  },
+  "M-EADSCKNE8": {
+   "mins": 121,
+   "ok": true
+  },
+  "9HLIcsDEuHE": {
+   "mins": 123,
+   "ok": true
+  },
+  "K0JcyrHN__A": {
+   "mins": 125,
+   "ok": true
+  },
+  "fLA1tBAC4mM": {
+   "mins": 120,
+   "ok": true
+  },
+  "mkK79PIjFtc": {
+   "mins": 123,
+   "ok": true
+  },
+  "4Xb2-9_J0FY": {
+   "mins": 121,
+   "ok": true
+  },
+  "5rdCObH1wiA": {
+   "mins": 123,
+   "ok": true
+  },
+  "5nA3C7N_Trw": {
+   "mins": null,
+   "ok": false
+  },
+  "fA0bRsYXUpQ": {
+   "mins": 126,
+   "ok": true
+  },
+  "CO91fgjFOHY": {
+   "mins": 128,
+   "ok": true
+  },
+  "BKz1-OghUOw": {
+   "mins": 126,
+   "ok": true
+  },
+  "ha0GuyBBgo4": {
+   "mins": null,
+   "ok": false
+  },
+  "VV-yAcqRSK8": {
+   "mins": null,
+   "ok": false
+  },
+  "DPjyCH8hRQw": {
+   "mins": null,
+   "ok": false
+  },
+  "C2CxAO25aIE": {
+   "mins": null,
+   "ok": false
+  },
+  "VUTPQYQYUjY": {
+   "mins": 120,
+   "ok": true
+  },
+  "vdB_aQBMEIc": {
+   "mins": null,
+   "ok": false
+  },
+  "d08ihj8g8v4": {
+   "mins": null,
+   "ok": false
+  },
+  "SN7xssPEijc": {
+   "mins": null,
+   "ok": false
+  },
+  "W8Yfn5Ohsmk": {
+   "mins": 240,
+   "ok": true
+  },
+  "5eDTQA1q9C4": {
+   "mins": 240,
+   "ok": true
+  },
+  "ZEw9muuzzJc": {
+   "mins": 240,
+   "ok": true
+  },
+  "YaDIszMS7No": {
+   "mins": 240,
+   "ok": true
+  },
+  "w3X_1OPF0Fw": {
+   "mins": 240,
+   "ok": true
+  },
+  "ZqNb32CoR48": {
+   "mins": 58,
+   "ok": true
+  },
+  "uqnY7Xsy1vk": {
+   "mins": 48,
+   "ok": true
+  },
+  "ObrZov3VJ48": {
+   "mins": 53,
+   "ok": true
+  },
+  "71AmOjWFCq0": {
+   "mins": 561,
+   "ok": true
+  },
+  "l7TfBaWZVbQ": {
+   "mins": 583,
+   "ok": true
+  },
+  "zKdnyOFPRHU": {
+   "mins": 58,
+   "ok": true
+  },
+  "wgtjTvGgktw": {
+   "mins": 60,
+   "ok": true
+  },
+  "rFRpnSxTWR0": {
+   "mins": 78,
+   "ok": true
+  },
+  "5DxJIXbWmPQ": {
+   "mins": 180,
+   "ok": true
+  },
+  "has-mJCrbY0": {
+   "mins": 420,
+   "ok": true
+  },
+  "LeoC6AX2RjQ": {
+   "mins": 60,
+   "ok": true
+  },
+  "vCTRNKPJr40": {
+   "mins": 180,
+   "ok": true
+  },
+  "zQhh3SoVAd8": {
+   "mins": 670,
+   "ok": true
+  },
+  "61zAt07N5us": {
+   "mins": 517,
+   "ok": true
+  },
+  "HsPy5tc-SWg": {
+   "mins": 499,
+   "ok": true
+  },
+  "y7ge3cjzcl4": {
+   "mins": 568,
+   "ok": true
+  },
+  "XM8npc74D3s": {
+   "mins": 558,
+   "ok": true
+  },
+  "2r9k0Os8zQQ": {
+   "mins": 531,
+   "ok": true
+  },
+  "1wXbtME7VQQ": {
+   "mins": 660,
+   "ok": true
+  },
+  "fVGmpl85BW0": {
+   "mins": 660,
+   "ok": true
+  },
+  "gLJm_IBfpxk": {
+   "mins": 660,
+   "ok": true
+  },
+  "iCBKtr0PYgY": {
+   "mins": 660,
+   "ok": true
+  },
+  "0ufFf9_AP5A": {
+   "mins": 660,
+   "ok": true
+  },
+  "eZ6TL5dtCLE": {
+   "mins": 660,
+   "ok": true
+  },
+  "qgunQk857Xk": {
+   "mins": 239,
+   "ok": true
+  },
+  "tRawQPTCxbQ": {
+   "mins": 238,
+   "ok": true
+  },
+  "vGaZXoBnnyQ": {
+   "mins": 234,
+   "ok": true
+  },
+  "hZp6yTZ7Gus": {
+   "mins": 234,
+   "ok": true
+  },
+  "MCbv_RIBJqU": {
+   "mins": 234,
+   "ok": true
+  },
+  "L_-Wo1uBayk": {
+   "mins": 227,
+   "ok": true
+  },
+  "9cPwzlF6JsI": {
+   "mins": 122,
+   "ok": true
+  },
   "QqQw2Nq0pGU": {
    "mins": 0,
    "ok": false
+  },
+  "HvNonNc5Oxg": {
+   "mins": 124,
+   "ok": true
+  },
+  "FDLJj5prBx4": {
+   "mins": 120,
+   "ok": true
+  },
+  "bRmxFj7oBqU": {
+   "mins": 120,
+   "ok": true
+  },
+  "3Buh0dEmhbM": {
+   "mins": 122,
+   "ok": true
+  },
+  "PRGjvbhvbsE": {
+   "mins": 123,
+   "ok": true
+  },
+  "qAOzk1GISio": {
+   "mins": 120,
+   "ok": true
+  },
+  "TiYQdSs7sV0": {
+   "mins": 120,
+   "ok": true
+  },
+  "DBQGyilyLgA": {
+   "mins": 120,
+   "ok": true
+  },
+  "tbsT4nsT5mk": {
+   "mins": 120,
+   "ok": true
+  },
+  "v0HLvoU1ZlA": {
+   "mins": 120,
+   "ok": true
+  },
+  "Q7EN5z9Askc": {
+   "mins": 120,
+   "ok": true
+  },
+  "977UgXCWFog": {
+   "mins": 168,
+   "ok": true
+  },
+  "uIwByPKcnjM": {
+   "mins": 180,
+   "ok": true
+  },
+  "y6m-6BE2YW8": {
+   "mins": 176,
+   "ok": true
+  },
+  "gH7hGl6QrSg": {
+   "mins": 180,
+   "ok": true
+  },
+  "jFcNXm0jisE": {
+   "mins": 180,
+   "ok": true
+  },
+  "wy-bClT-f60": {
+   "mins": 180,
+   "ok": true
+  },
+  "0dDUasEb4gE": {
+   "mins": 110,
+   "ok": true
+  },
+  "BSKq-1Trkos": {
+   "mins": 174,
+   "ok": true
+  },
+  "iFmQxeSgSTc": {
+   "mins": 132,
+   "ok": true
+  },
+  "89tsZP_Q9jk": {
+   "mins": 120,
+   "ok": true
+  },
+  "oW_c_tY5aMA": {
+   "mins": 180,
+   "ok": true
+  },
+  "zMrN2gTTTPA": {
+   "mins": 103,
+   "ok": true
+  },
+  "HkrobOgCeWg": {
+   "mins": 63,
+   "ok": true
+  },
+  "x9Hi2M364tE": {
+   "mins": 134,
+   "ok": true
+  },
+  "dWbGK8OsFEY": {
+   "mins": 120,
+   "ok": true
+  },
+  "Z6cHzdciti8": {
+   "mins": 5,
+   "ok": false
+  },
+  "A4zMh0Z6rdo": {
+   "mins": 100,
+   "ok": true
+  },
+  "YfB-fB4xSbQ": {
+   "mins": 310,
+   "ok": true
+  },
+  "5W6bwHtc-_U": {
+   "mins": null,
+   "ok": false
+  },
+  "H-VAlWpW22E": {
+   "mins": 252,
+   "ok": true
+  },
+  "BzXCzLo_oJM": {
+   "mins": 112,
+   "ok": true
+  },
+  "0r9sQ_A_OR8": {
+   "mins": 135,
+   "ok": true
+  },
+  "SpYCLHJdKFM": {
+   "mins": 117,
+   "ok": true
+  },
+  "0xyOF-bq_uI": {
+   "mins": 132,
+   "ok": true
+  },
+  "sRzszzNbFLk": {
+   "mins": 178,
+   "ok": true
+  },
+  "qImXAhdpTfM": {
+   "mins": 152,
+   "ok": true
+  },
+  "gtmlHMnFhcs": {
+   "mins": 209,
+   "ok": true
+  },
+  "uTeVLZxh0Ic": {
+   "mins": null,
+   "ok": false
+  },
+  "iWY16FG3jgY": {
+   "mins": 191,
+   "ok": true
+  },
+  "ez3UMuK7gD8": {
+   "mins": 209,
+   "ok": true
+  },
+  "eL5vCQCEUAk": {
+   "mins": 187,
+   "ok": true
+  },
+  "FNyGYXAn8k4": {
+   "mins": null,
+   "ok": false
+  },
+  "k3Jv6OA9DlM": {
+   "mins": 195,
+   "ok": true
+  },
+  "stEP0qq1aTg": {
+   "mins": 203,
+   "ok": true
   }
  }
 }

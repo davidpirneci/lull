@@ -36,7 +36,7 @@ Opening `index.html` straight from disk (`file://`) works for local files, but Y
 
 - Phones can't reach your laptop's `localhost`, so use the GitHub Pages URL. It's https on a real hostname, which YouTube embeds and "Add to Home Screen" both need.
 - **iPhone (Safari):** YouTube audio stops when the screen locks or you switch apps. That's an iOS limit on embedded YouTube and can't be worked around. Turn on **screen on** in settings. Your own audio files do keep playing in the background. iOS ignores page volume (use the hardware buttons), so the volume slider is hidden there, and there is no fullscreen button (use Add to Home Screen instead).
-- **Android (Chrome, Z Fold):** YouTube may pause when the screen turns off. **screen on** prevents that. Local files keep playing.
+- **Android (Chrome, Z Fold):** YouTube pauses itself when the page goes to the background, because Google keeps background play for Premium. lull fights back where a web page can. It loops a silent clip so lull owns the media notification and lock-screen controls. If YouTube pauses right after you leave the app, or right after a new track loads in the background, lull tells it to play again (up to 4 times). If YouTube still wins, playback resumes when you come back. A pause you make yourself, from the app or the notification, is never undone. Whether YouTube lets it through depends on YouTube, so test it on your phone. Install lull to the home screen first. Your own audio files always keep playing in the background.
 
 ### Keys
 

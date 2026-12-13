@@ -178,10 +178,14 @@
               onReady: resolve,
               onStateChange: (e) => {
                 if (e.data === YT.PlayerState.PLAYING) {
-                  state.wantPlaying = true; state.failures = 0; setPlaying(true); maybeFixTitle();
+                  state.wantPlaying = true; state.failures = 0; bgHeld = false; setPlaying(true); maybeFixTitle();
                   hideYouTubeExtras();
                 }
-                else if (e.data === YT.PlayerState.PAUSED) setPlaying(false);
+                else if (e.data === YT.PlayerState.PAUSED) {
+                  if (bgResume()) return;
+                  state.wantPlaying = false;            // paused outside lull (headphones out, another app took audio)
+                  setPlaying(false);
+                }
                 else if (e.data === YT.PlayerState.ENDED) { setPlaying(false); if (state.wantPlaying) next(); }
               },
               onError: (e) => (onIpHost && (e.data === 150 || e.data === 153)) ? (state.wantPlaying = false, setPlaying(false), suggestLocalhost()) : onPlaybackFailure(`YouTube refused to play this (error ${e.data}: ${({ 2: 'bad video ID', 5: 'HTML5 player error', 100: 'video removed or private', 101: 'owner disabled embedding', 150: 'owner disabled embedding', 153: 'missing referrer, open lull via http://localhost' })[e.data] || 'unavailable or blocked'}).`),
@@ -239,11 +243,13 @@
     clearTimeout(state.skipTimer);
     state.wantPlaying = autoplay;
     state.failedId = null;
+    if (document.hidden) { bgGraceUntil = Date.now() + 8000; bgRetries = 0; } // YouTube may pause a track loaded in the background
     if (state.engine && state.engine !== item.source) eng().stop();
     if (pushHistory && state.currentId && state.currentId !== id) state.history.push(state.currentId);
     state.currentId = id;
     state.engine = item.source;
     document.body.classList.toggle('yt-active', item.source === 'youtube');
+    syncKeepAlive();                            // start it inside the user's tap, while play is still allowed
     renderNow();
     renderLibrary();
     updateMediaSession();
@@ -276,6 +282,7 @@
     if (state.playing || state.wantPlaying) { state.wantPlaying = false; eng().pause(); setPlaying(false); }
     else {
       state.wantPlaying = true; state.failures = 0; state.failedId = null;
+      syncKeepAlive();
       Promise.resolve(eng().play()).catch((err) => {
         if (err && err.name === 'NotAllowedError') { state.wantPlaying = false; return; }
         onPlaybackFailure("This file couldn't be played.");
@@ -339,6 +346,7 @@
     if (p) { if (typeof wake === 'function' && !document.body.classList.contains('idle')) wake(); }
     else document.body.classList.remove('idle', 'deep');
     if ('mediaSession' in navigator) navigator.mediaSession.playbackState = p ? 'playing' : 'paused';
+    syncKeepAlive();
   }
 
   function setVolume(v) {
@@ -414,6 +422,53 @@
     ms.setActionHandler('previoustrack', () => prev());
     try { ms.setActionHandler('seekto', (d) => eng() && eng().seek(d.seekTime)); } catch {}
   }
+
+  /* ---------------- Background playback (Android) ---------------- */
+  // YouTube's player pauses itself when the page goes to the background (it reserves background play
+  // for Premium). The player lives in a cross-origin iframe, so we can't hide the page's visibility from it.
+  // What we can do: (1) on Android, loop a silent clip in our own page while YouTube should be playing, so
+  // lull owns the media notification and lock-screen pause goes through toggle() (clearing wantPlaying);
+  // (2) when YouTube pauses on its own right after the page is hidden, or right after a new track loads in
+  // the background, ask it to play again. A pause the user makes is never undone.
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  // var, not let/const: setPlaying() and playItem() can run before this block does
+  var bgGraceUntil = 0, bgRetries = 0;
+  var keepAlive = isAndroid ? (() => {
+    // 1 s of 8 kHz 8-bit mono silence as a WAV blob (no network, no file to cache)
+    const n = 8000, buf = new Uint8Array(44 + n), dv = new DataView(buf.buffer);
+    const str = (o, t) => [...t].forEach((c, i) => dv.setUint8(o + i, c.charCodeAt(0)));
+    str(0, 'RIFF'); dv.setUint32(4, 36 + n, true); str(8, 'WAVE'); str(12, 'fmt ');
+    dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+    dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true); dv.setUint16(32, 1, true); dv.setUint16(34, 8, true);
+    str(36, 'data'); dv.setUint32(40, n, true); buf.fill(128, 44);
+    const a = new Audio(URL.createObjectURL(new Blob([buf], { type: 'audio/wav' })));
+    a.loop = true; a.preload = 'auto';
+    return a;
+  })() : null;
+  function syncKeepAlive() {
+    if (!keepAlive) return;
+    const item = byId(state.currentId);
+    const want = state.wantPlaying && item && item.source === 'youtube';
+    if (want && keepAlive.paused) keepAlive.play().then(updateMediaSession).catch(() => {});
+    else if (!want && !keepAlive.paused) keepAlive.pause();
+  }
+  // Called when YouTube reports PAUSED. Returns true if we treated it as YouTube's own background pause.
+  function bgResume() {
+    if (!document.hidden || !state.wantPlaying || Date.now() > bgGraceUntil) return false;
+    bgHeld = true;
+    if (bgRetries < 4) {
+      bgRetries++;
+      setTimeout(() => { if (state.wantPlaying && eng()) eng().play(); }, 250 * bgRetries);
+    } else setPlaying(false);                   // YouTube won; resume when lull is back in front
+    return true;
+  }
+  var bgHeld = false;                           // YouTube paused itself in the background and we're holding playback
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { bgGraceUntil = Date.now() + 6000; bgRetries = 0; return; }
+    // Back in front: if YouTube's background pause won, pick up where it left off.
+    if (bgHeld && state.wantPlaying && eng()) eng().play();
+    bgHeld = false;
+  });
 
   /* ---------------- Brown noise layer (Web Audio, generated) ---------------- */
 

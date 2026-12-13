@@ -171,7 +171,8 @@
         // The player object exists before it is ready; anything else that loads meanwhile waits on ytPlayerReady.
         ytPlayerReady = new Promise((resolve) => {
           ytPlayer = new YT.Player('yt', {
-            host: 'https://www.youtube-nocookie.com',
+            // ?yt=com switches to the regular youtube.com host (for testing; nocookie is the private default)
+            host: new URLSearchParams(location.search).get('yt') === 'com' ? 'https://www.youtube.com' : 'https://www.youtube-nocookie.com',
             videoId: item.ref,
             playerVars: { autoplay: 0, controls: 0, disablekb: 1, fs: 0, iv_load_policy: 3, rel: 0, playsinline: 1, start: Math.floor(startAt), origin: location.origin, enablejsapi: 1, cc_load_policy: 0 },
             events: {
@@ -462,8 +463,11 @@
     } else setPlaying(false);                   // YouTube won; resume when lull is back in front
     return true;
   }
+  // With the video off, the player is always tucked away; with it on, only while lull is in the background.
+  function syncAudioOnly() { document.body.classList.toggle('audio-only', !state.prefs.video || (isAndroid && document.hidden)); }
   var bgHeld = false;                           // YouTube paused itself in the background and we're holding playback
   document.addEventListener('visibilitychange', () => {
+    syncAudioOnly();
     if (document.hidden) { bgGraceUntil = Date.now() + 6000; bgRetries = 0; return; }
     // Back in front: if YouTube's background pause won, pick up where it left off.
     if (bgHeld && state.wantPlaying && eng()) eng().play();
@@ -1168,7 +1172,7 @@
   shuffleBtn.addEventListener('click', () => setShuffle(!state.prefs.shuffle));
 
   const videoBtn = $('#btn-video');
-  const setVideo = (on) => { state.prefs.video = on; savePrefs(); pressed(videoBtn, on); document.body.classList.toggle('video-on', on); };
+  const setVideo = (on) => { state.prefs.video = on; savePrefs(); pressed(videoBtn, on); document.body.classList.toggle('video-on', on); syncAudioOnly(); };
   setVideo(state.prefs.video);
   videoBtn.addEventListener('click', () => setVideo(!state.prefs.video));
 

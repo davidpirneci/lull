@@ -101,6 +101,9 @@ body:not(.playing) #backdrop i { animation-duration: 160s; }
   height: calc(max(56.25vw, 100dvh) * 1.22);
   transform: translate(-50%, -50%);
 }
+/* Audio-only: tuck the player into a 0x0 invisible box (as Mixflow does). Android Chrome keeps
+   an invisible player's sound going in the background, but pauses a full-screen video. */
+body.audio-only #video-layer { inset: auto; left: 0; top: 0; width: 0; height: 0; visibility: hidden; }
 body.video-on.yt-active #video-layer { opacity: 0.28; }
 body.video-on.yt-active:not(.playing) #video-layer,
 body.video-on.yt-active.video-warming #video-layer { opacity: 0 !important; }

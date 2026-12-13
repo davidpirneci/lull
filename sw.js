@@ -1,5 +1,5 @@
 // Offline app shell. Bump VERSION when shipping changes so clients refresh.
-const VERSION = 'lull-v17';
+const VERSION = 'lull-v18';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {

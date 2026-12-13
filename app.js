@@ -14,7 +14,7 @@
 
   // Built-in stations. Every video was checked to play in an embed on 2026-12-13.
   // Bump PRESETS_VERSION when adding entries so existing installs pick up the new ones.
-  const PRESETS_VERSION = 4;
+  const PRESETS_VERSION = 5;
   const PRESETS = {   // [videoId, title, channel]
     focus: [
       ['wsFWVrV3rK4', 'music that will actually let you focus', 'Lucid State'],
@@ -30,6 +30,9 @@
       ['yeb-IGR4G5M', 'ambient focus beats for flow state', 'Deep Citadel'],
       ['akUMGyA86wE', 'ALONE: Winter Mission Outpost', 'Ambient Outpost'],
       ['29S2rWCH1SU', 'ALONE: Winter Mission Outpost 2', 'Ambient Outpost'],
+      ['remlyKNcRog', 'MUSIC FOR AUTOCAD: ambient electronica + IDM', 'arcologies'],
+      ['6nGITYREWF4', 'VAPOR DRIVE: atmospheric DnB & jungle', 'arcologies'],
+      ['A-i4_8YEBW8', 'PARTICLE SHIFT: atmospheric DnB & jungle', 'arcologies'],
     ],
     macroblank: [
       ['s-1e7IxV7Hc', '能界蘭極境', 'Macroblank'],
@@ -40,6 +43,15 @@
       ['0o4pbhF2WYY', '記憶ONLINE', 'Macroblank'],
       ['X89egMncxew', 'The Era of Information (with slowerpace 音楽)', 'Macroblank'],
       ['7iqtEcqDwPc', 'Void Television Mix', 'Macroblank'],
+    ],
+    vapor: [
+      ['9unfRDODtks', 'Yes Da Da Da', 'Windows96'],
+      ['fjiQX74gqpk', 'Dated New Aesthetic', 'Windows96'],
+      ['eyFfubvho4M', 'How To See Through Walls', 'Windows96'],
+      ['cqHffZQ0x6o', 'near death experience', 'ROMBREAKER'],
+      ['8UJjMro2CRw', 'ボールブレイカー', 'ROMBREAKER'],
+      ['cvcCKPBvbto', 'Rest, Heal', 'ROMBREAKER'],
+      ['_HY9wyLjRDE', 'POV: you found this cool mixtape at end of the world', 'Yaman Ege Music'],
     ],
     minecraft: [
       ['h8UpC5JbMU0', 'relax, everything will be okay…', 'BeforePhantoms'],
@@ -57,6 +69,12 @@
       ['4ENuzv-Xe0Q', 'Quiet Outpost: meditative ambient beneath the stars', 'Astral Ambience'],
       ['wBgVMR8ATHU', 'Deep Work Music: still', 'MERSO'],
       ['J-BKM2ig744', 'Deep Chillout: focus and stress relief', 'Chill Music Lab'],
+      ['xekuxRBoLaI', 'i will always be your friend', 'nobody'],
+      ['mlNe5enIjkk', 'turn off your brain', 'nobody'],
+      ['SfpW6h1Mqlk', 'everything will pass', 'nobody'],
+      ['Z5m1KasqYq0', "Don't worry, everything will be okay.", 'Timeless Hour'],
+      ['Yf_j8X5VINg', 'fall espresso', 'Timeless Hour'],
+      ['b0NgPyziCQQ', 'No rush, summer is over', 'Timeless Hour'],
     ],
     classical: [
       ['38LMlhYiQzc', '4 hours of classical music for studying', 'HALIDONMUSIC'],
@@ -69,6 +87,18 @@
       ['IV8LO-T66ys', 'Soft Piano: calm classical pieces', 'Essential Classics'],
       ['LwTv8S5co5Q', 'Classical Focus: music for studying', 'Essential Classics'],
       ['65J3eJH_yMY', 'The Library of Everything: classical for deep work', 'Study Sanctuary'],
+    ],
+    house: [
+      ['VRLFN6Hvps8', 'winter morning deep house mix', 'gesus8'],
+      ['-XWggjG9BKE', 'morning routine house mix pt.4', 'gesus8'],
+      ['zzHeZF8lY7E', 'authentic deep house mix (no AI)', 'gesus8'],
+      ['NZJV6pwjYhQ', 'sunset lo-fi house mix', 'vascoprod'],
+      ['5N2K1LLfDak', 'jazz deep house mix', 'vascoprod'],
+      ['7zqISD2Vh24', 'sunset deep house mix pt.3', 'vascoprod'],
+      ['mFZ7Rcx80X4', 'niche deep house + 90s commercials', 'Denz1000'],
+      ['DDAhTJq4u8M', 'lofi house for gettin your morning right', 'Denz1000'],
+      ['Me5qY1so8S8', 'night drive deep house mix', 'deep circuit'],
+      ['2yZwUlCIbe4', 'chill deep house mix', 'deep circuit'],
     ],
   };
   const PRESET_ORDER = Object.keys(PRESETS);

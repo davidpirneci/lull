@@ -2,17 +2,23 @@
   "about": "Trusted channels for lull's Discover feed. A GitHub Action reads their YouTube RSS daily and writes feed.json. To add a channel: open any of its videos, find the channel ID (starts with UC), add it under a station.",
   "minMinutes": 20,
   "perChannel": 6,
-  "maxItems": 150,
+  "maxItems": 200,
   "mute": ["phonk", "nightcore", "sped up", "speed up", "slowed + reverb", "reaction", "with lyrics", "(lyrics)", "lyric video", "remix", "bass boosted", "8d audio", "#shorts", "trailer", "teaser", "drill", "trap", "edm", "gym", "workout", "hype", "rage", "24/7", "24 7", "live stream", "livestream"],
   "stations": {
     "focus": [
       { "name": "Lucid State", "id": "UCkrpBFL5miFV1x6f3f07sMg" },
       { "name": "Focus State", "id": "UCv-5lXzHSXqDuuSIEGZFE-g" },
       { "name": "Deep Citadel", "id": "UChaNBdDGVQVumA8HJ3HIPjg" },
-      { "name": "Ambient Outpost", "id": "UCdCdZg90LAvxLWpl-yEj0Og" }
+      { "name": "Ambient Outpost", "id": "UCdCdZg90LAvxLWpl-yEj0Og" },
+      { "name": "arcologies", "id": "UC-3EC9T_BOMN1mdM9ZS0rLw" }
     ],
     "macroblank": [
       { "name": "Macroblank", "id": "UC5c8xw-NuFFfwjAtGKCjMuQ" }
+    ],
+    "vapor": [
+      { "name": "Windows96", "id": "UCUv2Q_X1VNxF_9elEGi05rQ" },
+      { "name": "ROMBREAKER", "id": "UCf70uIXrvGoHWndZP7xdB4A" },
+      { "name": "Yaman Ege Music", "id": "UCy93EiDT63l3P-Up0wRwrJg" }
     ],
     "minecraft": [
       { "name": "BeforePhantoms", "id": "UC94bNixwZc9pMsahvAk02lw" },
@@ -24,12 +30,20 @@
       { "name": "Giuseppe Centonze", "id": "UCiNpDDZ51Yz5qjma43107wg" },
       { "name": "Astral Ambience", "id": "UCQs7jM5OpW_Ns2ZWZxnxPMw" },
       { "name": "MERSO", "id": "UClgFS59KISpW3fPprHJF0Yw" },
-      { "name": "Chill Music Lab", "id": "UCwVQIkAtyZzQSA-OY1rsGig" }
+      { "name": "Chill Music Lab", "id": "UCwVQIkAtyZzQSA-OY1rsGig" },
+      { "name": "nobody", "id": "UCHRx3w9GE3r-iqpvIKsTgeQ" },
+      { "name": "Timeless Hour", "id": "UCH5nq8uHs9I2fgzTmlOa75g" }
     ],
     "classical": [
       { "name": "HALIDONMUSIC", "id": "UCyOfqgtsQaM3S-VZnsYnHjQ" },
       { "name": "Essential Classics", "id": "UCohcCsF4Eon2BWj3_QD__YQ" },
       { "name": "Study Sanctuary", "id": "UCDzwgCBRXRitUidXbRPdAzg" }
+    ],
+    "house": [
+      { "name": "gesus8", "id": "UCcxwsqIla5A6gf5Cq7cy4DA" },
+      { "name": "vascoprod", "id": "UCDQeWlRUGoslTxkJR7ZZAqw" },
+      { "name": "Denz1000", "id": "UC5ChaM4pM8tVdZc3CF7AFNA" },
+      { "name": "deep circuit", "id": "UCWM-lCz5z8MUEyLiUx0URpA" }
     ]
   }
 }

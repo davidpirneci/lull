@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: feed
@@ -25,11 +24,11 @@ jobs:
         with:
           node-version: 20
       - run: node scripts/build-feed.mjs
+      # The push below also starts the Pages build, so there's no separate deploy step.
       - name: Commit feed.json if it changed
-        id: commit
         run: |
           if git diff --quiet -- feed.json && git ls-files --error-unmatch feed.json >/dev/null 2>&1; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
+            exit 0
           fi
           git config user.name "lull-feed-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,10 +36,3 @@ jobs:
           git commit -m "Update discover feed"
           git pull --rebase origin main
           git push
-          echo "changed=true" >> "$GITHUB_OUTPUT"
-      # Pushes made with GITHUB_TOKEN don't trigger a Pages build, so ask for one.
-      - name: Rebuild Pages
-        if: steps.commit.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the site will pick up feed.json on the next push."

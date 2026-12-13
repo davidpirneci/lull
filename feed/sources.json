@@ -1,0 +1,35 @@
+{
+  "about": "Trusted channels for lull's Discover feed. A GitHub Action reads their YouTube RSS daily and writes feed.json. To add a channel: open any of its videos, find the channel ID (starts with UC), add it under a station.",
+  "minMinutes": 20,
+  "perChannel": 6,
+  "maxItems": 150,
+  "mute": ["phonk", "nightcore", "sped up", "speed up", "slowed + reverb", "reaction", "lyrics", "lyric video", "remix", "bass boosted", "8d audio", "#shorts", "trailer", "teaser", "drill", "trap", "edm", "gym", "workout", "hype", "rage"],
+  "stations": {
+    "focus": [
+      { "name": "Lucid State", "id": "UCkrpBFL5miFV1x6f3f07sMg" },
+      { "name": "Focus State", "id": "UCv-5lXzHSXqDuuSIEGZFE-g" },
+      { "name": "Deep Citadel", "id": "UChaNBdDGVQVumA8HJ3HIPjg" },
+      { "name": "Ambient Outpost", "id": "UCdCdZg90LAvxLWpl-yEj0Og" }
+    ],
+    "macroblank": [
+      { "name": "Macroblank", "id": "UC5c8xw-NuFFfwjAtGKCjMuQ" }
+    ],
+    "minecraft": [
+      { "name": "BeforePhantoms", "id": "UC94bNixwZc9pMsahvAk02lw" },
+      { "name": "Drift Away Ambience", "id": "UCLxbf-HtFL9iaktjrQwRm5g" },
+      { "name": "CozyCraft", "id": "UCeu6U67OzJhV1KwBansH3Dg" }
+    ],
+    "calm": [
+      { "name": "Quiet Quest", "id": "UC1dVfl5-I98WX3yCy8IJQMg" },
+      { "name": "Giuseppe Centonze", "id": "UCiNpDDZ51Yz5qjma43107wg" },
+      { "name": "Astral Ambience", "id": "UCQs7jM5OpW_Ns2ZWZxnxPMw" },
+      { "name": "MERSO", "id": "UClgFS59KISpW3fPprHJF0Yw" },
+      { "name": "Chill Music Lab", "id": "UCwVQIkAtyZzQSA-OY1rsGig" }
+    ],
+    "classical": [
+      { "name": "HALIDONMUSIC", "id": "UCyOfqgtsQaM3S-VZnsYnHjQ" },
+      { "name": "Essential Classics", "id": "UCohcCsF4Eon2BWj3_QD__YQ" },
+      { "name": "Study Sanctuary", "id": "UCDzwgCBRXRitUidXbRPdAzg" }
+    ]
+  }
+}

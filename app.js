@@ -14,7 +14,7 @@
 
   // Built-in stations. Every video was checked to play in an embed on 2026-12-13.
   // Bump PRESETS_VERSION when adding entries so existing installs pick up the new ones.
-  const PRESETS_VERSION = 3;
+  const PRESETS_VERSION = 4;
   const PRESETS = {   // [videoId, title, channel]
     focus: [
       ['wsFWVrV3rK4', 'music that will actually let you focus', 'Lucid State'],
@@ -57,6 +57,18 @@
       ['4ENuzv-Xe0Q', 'Quiet Outpost: meditative ambient beneath the stars', 'Astral Ambience'],
       ['wBgVMR8ATHU', 'Deep Work Music: still', 'MERSO'],
       ['J-BKM2ig744', 'Deep Chillout: focus and stress relief', 'Chill Music Lab'],
+    ],
+    classical: [
+      ['38LMlhYiQzc', '4 hours of classical music for studying', 'HALIDONMUSIC'],
+      ['mIYzp5rcTvU', 'classical music for reading: Mozart, Chopin, Debussy', 'HALIDONMUSIC'],
+      ['IQWOQYxPliY', 'Classical Focus: music for concentration', 'HALIDONMUSIC'],
+      ['VmImA0YKsJg', 'Bach: classical music for brain power', 'HALIDONMUSIC'],
+      ['IVpuTD-2SEo', 'Chopin: Complete Nocturnes (Luke Faulkner)', 'HALIDONMUSIC'],
+      ['IGM1T0t7qts', 'Debussy: piano solo', 'HALIDONMUSIC'],
+      ['5pyhBJzuixM', 'Satie: Gymnopédies & Gnossiennes', 'Brilliant Classics'],
+      ['IV8LO-T66ys', 'Soft Piano: calm classical pieces', 'Essential Classics'],
+      ['LwTv8S5co5Q', 'Classical Focus: music for studying', 'Essential Classics'],
+      ['65J3eJH_yMY', 'The Library of Everything: classical for deep work', 'Study Sanctuary'],
     ],
   };
   const PRESET_ORDER = Object.keys(PRESETS);
@@ -746,6 +758,96 @@
     toast(n ? `Restored ${n} preset mix${n === 1 ? '' : 'es'}.` : 'All presets are already in your library.');
   });
 
+  /* ---------------- Discover (curated feed) ---------------- */
+  // feed.json is rebuilt daily by a GitHub Action from trusted channels (feed/sources.json):
+  // long, embeddable uploads only, with a mute list for the loud stuff. No API key, no search, no tracking.
+  const FEED_URLS = ['feed.json', 'https://raw.githubusercontent.com/davidpirneci/lull/main/feed.json'];
+  const discover = { items: null, loadedAt: 0, filter: null, error: false };
+  async function loadDiscover() {
+    if (discover.items && Date.now() - discover.loadedAt < 10 * 60000) { renderDiscover(); return; }
+    if (!discover.items) { $('#disc-list').innerHTML = '<li class="empty">Loading…</li>'; }
+    for (const url of FEED_URLS) {
+      try {
+        const res = await fetch(url, { cache: 'no-cache' });
+        if (!res.ok) continue;
+        const data = await res.json();
+        if (!Array.isArray(data.items)) continue;
+        discover.items = data.items; discover.updated = data.updated; discover.loadedAt = Date.now(); discover.error = false;
+        break;
+      } catch {}
+    }
+    if (!discover.items) discover.error = true;
+    renderDiscover();
+  }
+  const ago = (iso) => {
+    const d = (Date.now() - Date.parse(iso)) / 86400000;
+    if (!isFinite(d)) return '';
+    if (d < 1) return 'today';
+    if (d < 2) return 'yesterday';
+    if (d < 30) return `${Math.floor(d)} days ago`;
+    if (d < 365) return `${Math.floor(d / 30)} mo ago`;
+    return `${Math.floor(d / 365)} y ago`;
+  };
+  const mins = (m) => (m == null ? '' : m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ' ' + (m % 60) + ' m' : ''}` : `${m} m`);
+  const inLibrary = (ref) => state.library.find((x) => x.source === 'youtube' && x.ref === ref);
+  function addFromFeed(it, { play = false } = {}) {
+    let item = inLibrary(it.id);
+    if (!item) {
+      item = { id: uid(), title: it.title, author: it.channel, source: 'youtube', ref: it.id, tag: it.station, addedAt: Date.now() };
+      state.library.push(item);
+      saveLib();
+      renderLibrary();
+      if (!play) toast(`Added to ${it.station}.`);
+    }
+    if (play) playItem(item.id);
+    renderDiscover();
+  }
+  function renderDiscover() {
+    const list = $('#disc-list');
+    const items = discover.items || [];
+    const stations = [...PRESET_ORDER, ...new Set(items.map((i) => i.station))].filter((t, i, a) => a.indexOf(t) === i && items.some((x) => x.station === t));
+    if (discover.filter == null) discover.filter = stations.includes(state.prefs.filter) ? state.prefs.filter : 'all';
+    if (discover.filter !== 'all' && !stations.includes(discover.filter)) discover.filter = 'all';
+    $('#disc-filter').replaceChildren(...['all', ...stations].map((t) => {
+      const b = document.createElement('button');
+      b.className = 'chip' + (t === discover.filter ? ' on' : '');
+      b.textContent = t;
+      b.onclick = () => { discover.filter = t; renderDiscover(); list.scrollTop = 0; };
+      return b;
+    }));
+    $('#disc-updated').textContent = discover.updated ? `Refreshed ${ago(discover.updated)}` : '';
+    if (discover.error) { list.innerHTML = "<li class=\"empty\">Couldn't load the feed. It's built daily on GitHub; check back later.</li>"; return; }
+    const shown = items.filter((i) => discover.filter === 'all' || i.station === discover.filter);
+    if (!shown.length) { list.innerHTML = '<li class="empty">No new uploads here yet. The feed refreshes daily.</li>'; return; }
+    list.replaceChildren(...shown.map((it) => {
+      const have = inLibrary(it.id);
+      const li = document.createElement('li');
+      li.className = 'lib-item disc-item' + (have ? ' have' : '') + (have && have.id === state.currentId ? ' current' : '');
+      const th = document.createElement('img'); th.loading = 'lazy'; th.alt = ''; th.className = 'thumb';
+      th.src = `https://i.ytimg.com/vi/${it.id}/mqdefault.jpg`;
+      const t = document.createElement('span'); t.className = 't'; t.textContent = it.title; t.title = it.title;
+      const m = document.createElement('span'); m.className = 'meta';
+      m.textContent = [it.channel, discover.filter === 'all' ? it.station : '', mins(it.mins), ago(it.published)].filter(Boolean).join(' · ');
+      const add = document.createElement('button'); add.className = 'del add';
+      add.innerHTML = have ? '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' : '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';
+      add.title = have ? `In your library (${have.tag})` : `Add to ${it.station}`;
+      add.setAttribute('aria-label', have ? `${it.title} is in your library` : `Add ${it.title} to ${it.station}`);
+      add.disabled = !!have;
+      add.onclick = (e) => { e.stopPropagation(); addFromFeed(it); };
+      add.onkeydown = (e) => e.stopPropagation();
+      li.append(th, t, m, add);
+      li.tabIndex = 0;
+      li.setAttribute('role', 'button');
+      li.setAttribute('aria-label', `Play ${it.title}`);
+      li.onclick = () => addFromFeed(it, { play: true });
+      li.onkeydown = (e) => {
+        if (e.target !== li) return;
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); addFromFeed(it, { play: true }); }
+      };
+      return li;
+    }));
+  }
+
   /* ---------------- Export / import ---------------- */
 
   $('#btn-export').addEventListener('click', () => {
@@ -891,10 +993,10 @@
 
   /* ---------------- Panels, toast, idle ---------------- */
 
-  const sheets = ['add', 'library', 'settings'];
+  const sheets = ['add', 'library', 'settings', 'discover'];
   const anyOpen = () => sheets.some((id) => !$('#' + id).hidden);
   function syncScrim() {
-    $('#scrim').hidden = $('#library').hidden && $('#settings').hidden;
+    $('#scrim').hidden = $('#library').hidden && $('#settings').hidden && $('#discover').hidden;
     $('#btn-settings').setAttribute('aria-expanded', String(!$('#settings').hidden));
     if (anyOpen()) document.body.classList.remove('idle');
   }
@@ -904,6 +1006,7 @@
     syncScrim();
     if (id === 'add' && matchMedia('(hover: hover)').matches) setTimeout(() => $('#add-tag').focus(), 0);
     if (id === 'library') { const cur = $('.lib-item.current'); if (cur) cur.scrollIntoView({ block: 'center' }); }
+    if (id === 'discover') loadDiscover();
   }
   function togglePanel(id) { $('#' + id).hidden ? openModal(id) : closeAll(); }
   function closeAll() { sheets.forEach((s) => { $('#' + s).hidden = true; }); $('#add-status').textContent = ''; syncScrim(); }
@@ -1153,6 +1256,7 @@
   $('#btn-prev').addEventListener('click', prev);
   $('#btn-add').addEventListener('click', () => openModal('add'));
   $('#btn-library').addEventListener('click', () => togglePanel('library'));
+  $('#btn-discover').addEventListener('click', () => togglePanel('discover'));
   $('#btn-settings').addEventListener('click', () => togglePanel('settings'));
   document.querySelectorAll('#timer-seg button').forEach((b) => b.addEventListener('click', () => setTimer(+b.dataset.min)));
   $('#btn-noise').addEventListener('click', () => setNoise(!noise.on));
@@ -1234,6 +1338,7 @@
       arrowup: () => { vol.value = Math.min(100, state.prefs.vol + 5); setVolume(+vol.value); },
       arrowdown: () => { vol.value = Math.max(0, state.prefs.vol - 5); setVolume(+vol.value); },
       l: () => togglePanel('library'),
+      d: () => togglePanel('discover'),
       o: () => togglePanel('settings'),
       a: () => openModal('add'),
       s: () => setShuffle(!state.prefs.shuffle),

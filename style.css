@@ -344,6 +344,12 @@ input[type="range"] { accent-color: var(--accent); height: 28px; }
 @keyframes slide { from { transform: translateX(24px); opacity: 0; } }
 .drawer-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
 .drawer-head h2 { margin: 0; font-weight: 400; font-size: 15px; letter-spacing: .08em; }
+.drawer-note { margin: 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 11px; line-height: 1.5; color: var(--muted); letter-spacing: .03em; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.lib-item.disc-item .add { opacity: .75; }
+.lib-item.disc-item .add svg { width: 18px; height: 18px; }
+.disc-item .add:hover { color: var(--fg); background: rgba(255, 255, 255, .06); }
+.lib-item.disc-item.have .add { color: var(--accent); opacity: .9; cursor: default; }
+.disc-item.have .add:hover { background: none; }
 .drawer-foot { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
 .file-btn { cursor: pointer; }
 

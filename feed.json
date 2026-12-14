@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-13T14:01:49.178Z",
+ "updated": "2026-12-14T22:43:25.994Z",
  "items": [
+  {
+   "id": "4obpD4aTlSU",
+   "title": "music for intense coding & vibe coding | pomodoro 50/10",
+   "channel": "Chill Music Lab",
+   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+   "station": "calm",
+   "published": "2026-12-14T17:58:51+00:00",
+   "mins": 177
+  },
+  {
+   "id": "i8WAlo7cY94",
+   "title": "THE WEIGHT OF SILENCE — Dark Ambient Music for Winter Isolation",
+   "channel": "Ambient Outpost",
+   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
+   "station": "focus",
+   "published": "2026-12-14T15:33:26+00:00",
+   "mins": 120
+  },
+  {
+   "id": "ht4OBiOtKMg",
+   "title": "pov: you're waiting for Santa on Christmas Eve in 1890 | Classical Music for Christmas",
+   "channel": "Essential Classics",
+   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
+   "station": "classical",
+   "published": "2026-12-14T15:16:43+00:00",
+   "mins": 133
+  },
+  {
+   "id": "sV4Nnex08a8",
+   "title": "Deep Work Music By The Ocean | Ambient Focus Beats For Coding, Writing And Long Study Sessions",
+   "channel": "Deep Citadel",
+   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
+   "station": "focus",
+   "published": "2026-12-14T13:56:56+00:00",
+   "mins": 126
+  },
+  {
+   "id": "0SAxgjXIywA",
+   "title": "Deep Work Music For Flow State - Ultra Focus Music To Boost Cognitive Productivity",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-14T13:11:27+00:00",
+   "mins": 124
+  },
+  {
+   "id": "n1gIE6ydUsc",
+   "title": "you've earned a quiet night to yourself… (minecraft music & ambience)",
+   "channel": "CozyCraft",
+   "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
+   "station": "minecraft",
+   "published": "2026-12-14T12:00:43+00:00",
+   "mins": 660
+  },
+  {
+   "id": "rgAhzN8pbP8",
+   "title": "Winter Classical Music | with videos of magical, snow-covered woods",
+   "channel": "HALIDONMUSIC",
+   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
+   "station": "classical",
+   "published": "2026-12-14T12:00:36+00:00",
+   "mins": 144
+  },
+  {
+   "id": "XbR7vVr4-UE",
+   "title": "Ambient Study Music - Not AI - 4 Hours Of Deep Focus Music To Improve Memory And Concentration",
+   "channel": "Quiet Quest",
+   "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
+   "station": "calm",
+   "published": "2026-12-14T12:00:29+00:00",
+   "mins": 228
+  },
+  {
+   "id": "ukRvowNXT5w",
+   "title": "for a quiet mind that's ready to work | string quartet for deep focus",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-14T11:00:25+00:00",
+   "mins": 187
+  },
+  {
+   "id": "43mL46kQfos",
+   "title": "music that will get you into flowstate.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-14T07:48:21+00:00",
+   "mins": 76
+  },
+  {
+   "id": "QxilLL4VIYw",
+   "title": "The Armchair Hour — Coffee & Soft Jazz",
+   "channel": "Timeless Hour",
+   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
+   "station": "calm",
+   "published": "2026-12-14T05:15:35+00:00",
+   "mins": 22
+  },
   {
    "id": "UUiDRcr87JM",
    "title": "Deep Work Music | Underwater Office Ambience For Deep Focus & Maximum Productivity",
@@ -254,33 +353,6 @@
    "mins": 499
   },
   {
-   "id": "K0JcyrHN__A",
-   "title": "Ambient Focus Music | Neural Focus Music For Deep Work Sessions & High Concentration",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-08T13:11:18+00:00",
-   "mins": 125
-  },
-  {
-   "id": "k3Jv6OA9DlM",
-   "title": "The Library of Golden Afternoons | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-08T11:00:32+00:00",
-   "mins": 195
-  },
-  {
-   "id": "wTfNAqgeAWQ",
-   "title": "playlist to enter flowstate.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-08T07:34:22+00:00",
-   "mins": 76
-  },
-  {
    "id": "VUTPQYQYUjY",
    "title": "THE BLACK VALLEY — Dark Winter Ambient Music for Deep Focus",
    "channel": "Ambient Outpost",
@@ -416,15 +488,6 @@
    "mins": 180
   },
   {
-   "id": "BKz1-OghUOw",
-   "title": "Deep Work Music - Ambient Focus Beats For Deep Concentration & Ultimate Productivity",
-   "channel": "Deep Citadel",
-   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
-   "station": "focus",
-   "published": "2026-12-03T13:56:42+00:00",
-   "mins": 126
-  },
-  {
    "id": "2r9k0Os8zQQ",
    "title": "don't worry, it gets better... (minecraft music w/ rain)",
    "channel": "Drift Away Ambience",
@@ -488,15 +551,6 @@
    "mins": 240
   },
   {
-   "id": "qImXAhdpTfM",
-   "title": "That's Why Tchaikovsky is PERFECT for Christmas | Nutcracker, Swan Lake & Sleeping Beauty",
-   "channel": "Essential Classics",
-   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
-   "station": "classical",
-   "published": "2026-11-30T13:00:37+00:00",
-   "mins": 152
-  },
-  {
    "id": "qgunQk857Xk",
    "title": "Deep Focus - 4 Hours Of Study Music For Concentration And Memory - Ambient Study Playlist",
    "channel": "Quiet Quest",
@@ -504,15 +558,6 @@
    "station": "calm",
    "published": "2026-11-30T12:00:22+00:00",
    "mins": 239
-  },
-  {
-   "id": "H-VAlWpW22E",
-   "title": "4 Hours of Warm Classical Music by the Fire | with video of a crackling fireplace",
-   "channel": "HALIDONMUSIC",
-   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "station": "classical",
-   "published": "2026-11-30T12:00:11+00:00",
-   "mins": 252
   },
   {
    "id": "fVGmpl85BW0",
@@ -639,15 +684,6 @@
    "station": "calm",
    "published": "2026-11-22T11:00:37+00:00",
    "mins": 180
-  },
-  {
-   "id": "zMrN2gTTTPA",
-   "title": "Make Your Next Move Count — Motivational Music for Work | No AI Music",
-   "channel": "Chill Music Lab",
-   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-   "station": "calm",
-   "published": "2026-11-19T12:04:00+00:00",
-   "mins": 103
   },
   {
    "id": "L-EbGvFFlwg",
@@ -785,24 +821,6 @@
    "mins": 47
   },
   {
-   "id": "w3X_1OPF0Fw",
-   "title": "FOREST WATCH — Keeper of the Deep | Dark Ambient Music",
-   "channel": "Ambient Outpost",
-   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
-   "station": "focus",
-   "published": "2026-11-02T15:48:41+00:00",
-   "mins": 240
-  },
-  {
-   "id": "eZ6TL5dtCLE",
-   "title": "you can take care of everything tomorrow… (minecraft music & rain ambience)",
-   "channel": "CozyCraft",
-   "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
-   "station": "minecraft",
-   "published": "2026-11-02T12:00:31+00:00",
-   "mins": 660
-  },
-  {
    "id": "MCbv_RIBJqU",
    "title": "Deep Focus - 4 Hours Of Ambient Music To Study And Concentrate - Thinking Music",
    "channel": "Quiet Quest",
@@ -830,15 +848,6 @@
    "mins": 66
   },
   {
-   "id": "Yf_j8X5VINg",
-   "title": "fall 🍁 Espresso",
-   "channel": "Timeless Hour",
-   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
-   "station": "calm",
-   "published": "2026-11-01T05:15:16+00:00",
-   "mins": 123
-  },
-  {
    "id": "kixoVHONaBg",
    "title": "need someone?",
    "channel": "nobody",
@@ -855,15 +864,6 @@
    "station": "calm",
    "published": "2026-10-26T19:17:50+00:00",
    "mins": 120
-  },
-  {
-   "id": "L_-Wo1uBayk",
-   "title": "📚 Learning In Process - Calm Music For Studying, Concentration And Memory - Ambient Study Music",
-   "channel": "Quiet Quest",
-   "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
-   "station": "calm",
-   "published": "2026-10-26T12:00:15+00:00",
-   "mins": 227
   },
   {
    "id": "SfpW6h1Mqlk",
@@ -1380,6 +1380,10 @@
   }
  ],
  "checked": {
+  "43mL46kQfos": {
+   "mins": 76,
+   "ok": true
+  },
   "OKXjUPo8dvo": {
    "mins": 75,
    "ok": true
@@ -1400,8 +1404,8 @@
    "mins": 75,
    "ok": true
   },
-  "wTfNAqgeAWQ": {
-   "mins": 76,
+  "0SAxgjXIywA": {
+   "mins": 124,
    "ok": true
   },
   "UUiDRcr87JM": {
@@ -1424,8 +1428,8 @@
    "mins": 123,
    "ok": true
   },
-  "K0JcyrHN__A": {
-   "mins": 125,
+  "sV4Nnex08a8": {
+   "mins": 126,
    "ok": true
   },
   "mkK79PIjFtc": {
@@ -1452,9 +1456,13 @@
    "mins": 128,
    "ok": true
   },
-  "BKz1-OghUOw": {
-   "mins": 126,
+  "i8WAlo7cY94": {
+   "mins": 120,
    "ok": true
+  },
+  "OHI7WeHFbIA": {
+   "mins": null,
+   "ok": false
   },
   "ha0GuyBBgo4": {
    "mins": null,
@@ -1484,10 +1492,6 @@
    "mins": null,
    "ok": false
   },
-  "SN7xssPEijc": {
-   "mins": null,
-   "ok": false
-  },
   "W8Yfn5Ohsmk": {
    "mins": 240,
    "ok": true
@@ -1501,10 +1505,6 @@
    "ok": true
   },
   "YaDIszMS7No": {
-   "mins": 240,
-   "ok": true
-  },
-  "w3X_1OPF0Fw": {
    "mins": 240,
    "ok": true
   },
@@ -1728,6 +1728,10 @@
    "mins": 180,
    "ok": true
   },
+  "xcwaQmA3sWc": {
+   "mins": null,
+   "ok": false
+  },
   "zQhh3SoVAd8": {
    "mins": 670,
    "ok": true
@@ -1752,6 +1756,10 @@
    "mins": 531,
    "ok": true
   },
+  "n1gIE6ydUsc": {
+   "mins": 660,
+   "ok": true
+  },
   "1wXbtME7VQQ": {
    "mins": 660,
    "ok": true
@@ -1772,8 +1780,8 @@
    "mins": 660,
    "ok": true
   },
-  "eZ6TL5dtCLE": {
-   "mins": 660,
+  "XbR7vVr4-UE": {
+   "mins": 228,
    "ok": true
   },
   "qgunQk857Xk": {
@@ -1796,17 +1804,13 @@
    "mins": 234,
    "ok": true
   },
-  "L_-Wo1uBayk": {
-   "mins": 227,
-   "ok": true
+  "QqQw2Nq0pGU": {
+   "mins": 0,
+   "ok": false
   },
   "9cPwzlF6JsI": {
    "mins": 122,
    "ok": true
-  },
-  "QqQw2Nq0pGU": {
-   "mins": 0,
-   "ok": false
   },
   "HvNonNc5Oxg": {
    "mins": 124,
@@ -1876,6 +1880,10 @@
    "mins": 180,
    "ok": true
   },
+  "4obpD4aTlSU": {
+   "mins": 177,
+   "ok": true
+  },
   "0dDUasEb4gE": {
    "mins": 110,
    "ok": true
@@ -1894,10 +1902,6 @@
   },
   "oW_c_tY5aMA": {
    "mins": 180,
-   "ok": true
-  },
-  "zMrN2gTTTPA": {
-   "mins": 103,
    "ok": true
   },
   "i03eA09Hc1Q": {
@@ -1922,6 +1926,10 @@
   },
   "xCxiZMBuNC4": {
    "mins": 28,
+   "ok": true
+  },
+  "QxilLL4VIYw": {
+   "mins": 22,
    "ok": true
   },
   "YLEuSJ4-ZOI": {
@@ -1956,8 +1964,8 @@
    "mins": 72,
    "ok": true
   },
-  "Yf_j8X5VINg": {
-   "mins": 123,
+  "rgAhzN8pbP8": {
+   "mins": 144,
    "ok": true
   },
   "HkrobOgCeWg": {
@@ -1984,12 +1992,8 @@
    "mins": 310,
    "ok": true
   },
-  "5W6bwHtc-_U": {
-   "mins": null,
-   "ok": false
-  },
-  "H-VAlWpW22E": {
-   "mins": 252,
+  "ht4OBiOtKMg": {
+   "mins": 133,
    "ok": true
   },
   "BzXCzLo_oJM": {
@@ -2012,8 +2016,8 @@
    "mins": 178,
    "ok": true
   },
-  "qImXAhdpTfM": {
-   "mins": 152,
+  "ukRvowNXT5w": {
+   "mins": 187,
    "ok": true
   },
   "mAUpecJne5o": {
@@ -2038,14 +2042,6 @@
   },
   "eL5vCQCEUAk": {
    "mins": 187,
-   "ok": true
-  },
-  "FNyGYXAn8k4": {
-   "mins": null,
-   "ok": false
-  },
-  "k3Jv6OA9DlM": {
-   "mins": 195,
    "ok": true
   },
   "HZIR4ta29Yo": {

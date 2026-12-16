@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-14T22:43:25.994Z",
+ "updated": "2026-12-16T01:14:31.166Z",
  "items": [
+  {
+   "id": "uSGZlWXPnHU",
+   "title": "Deep Work Music At An Oceanfront Desk | Ambient Focus Beats For Coding And Writing",
+   "channel": "Deep Citadel",
+   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
+   "station": "focus",
+   "published": "2026-12-15T13:56:17+00:00",
+   "mins": 113
+  },
+  {
+   "id": "Jt6hMPDkOI4",
+   "title": "Alpha Beta Focus Music For Reaching The Flow State Deep Work And High Productivity Habits",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-15T13:02:23+00:00",
+   "mins": 121
+  },
+  {
+   "id": "pFB43NiRswI",
+   "title": "for a mind that's finally ready to begin | string quartet for deep focus",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-15T11:00:07+00:00",
+   "mins": 209
+  },
+  {
+   "id": "ElY9PY-Ir2M",
+   "title": "winter morning deep house mix pt.2",
+   "channel": "gesus8",
+   "channelId": "UCcxwsqIla5A6gf5Cq7cy4DA",
+   "station": "house",
+   "published": "2026-12-15T08:00:28+00:00",
+   "mins": 35
+  },
+  {
+   "id": "53STc52o7gM",
+   "title": "music to focus for hours.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-15T07:46:42+00:00",
+   "mins": 76
+  },
   {
    "id": "4obpD4aTlSU",
    "title": "music for intense coding & vibe coding | pomodoro 50/10",
@@ -290,15 +335,6 @@
    "mins": 121
   },
   {
-   "id": "9HLIcsDEuHE",
-   "title": "Ambient Focus Music For Deep Work - Neural Frequencies For Ultimate Concentration",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-09T13:09:37+00:00",
-   "mins": 123
-  },
-  {
    "id": "0dDUasEb4gE",
    "title": "chill playlist for getting things done without rush.",
    "channel": "Chill Music Lab",
@@ -317,15 +353,6 @@
    "mins": 134
   },
   {
-   "id": "eL5vCQCEUAk",
-   "title": "The Library of the Open Page | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-09T11:00:07+00:00",
-   "mins": 187
-  },
-  {
    "id": "977UgXCWFog",
    "title": "Deep Work Music — Rain on the Glass to Code, Study & Stay Until It Clears",
    "channel": "MERSO",
@@ -333,15 +360,6 @@
    "station": "calm",
    "published": "2026-12-09T10:44:49+00:00",
    "mins": 168
-  },
-  {
-   "id": "wsFWVrV3rK4",
-   "title": "music that will actually let you focus.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-09T07:51:25+00:00",
-   "mins": 75
   },
   {
    "id": "HsPy5tc-SWg",
@@ -450,15 +468,6 @@
    "station": "calm",
    "published": "2026-12-04T15:14:04+00:00",
    "mins": 174
-  },
-  {
-   "id": "CO91fgjFOHY",
-   "title": "Deep Work Music For Deep Focus And Concentration | Study Music And Productivity Music",
-   "channel": "Deep Citadel",
-   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
-   "station": "focus",
-   "published": "2026-12-04T13:57:56+00:00",
-   "mins": 128
   },
   {
    "id": "0xyOF-bq_uI",
@@ -1019,15 +1028,6 @@
    "mins": 29
   },
   {
-   "id": "ca-723Sp2o8",
-   "title": "hard house and speed garage mix pt.2",
-   "channel": "gesus8",
-   "channelId": "UCcxwsqIla5A6gf5Cq7cy4DA",
-   "station": "house",
-   "published": "2026-08-20T12:00:26+00:00",
-   "mins": 61
-  },
-  {
    "id": "mFZ7Rcx80X4",
    "title": "when bro hits u with the niche deep house + 90s commercials combo",
    "channel": "Denz1000",
@@ -1380,6 +1380,10 @@
   }
  ],
  "checked": {
+  "53STc52o7gM": {
+   "mins": 76,
+   "ok": true
+  },
   "43mL46kQfos": {
    "mins": 76,
    "ok": true
@@ -1400,8 +1404,8 @@
    "mins": 75,
    "ok": true
   },
-  "wsFWVrV3rK4": {
-   "mins": 75,
+  "Jt6hMPDkOI4": {
+   "mins": 121,
    "ok": true
   },
   "0SAxgjXIywA": {
@@ -1424,8 +1428,8 @@
    "mins": 121,
    "ok": true
   },
-  "9HLIcsDEuHE": {
-   "mins": 123,
+  "uSGZlWXPnHU": {
+   "mins": 113,
    "ok": true
   },
   "sV4Nnex08a8": {
@@ -1452,9 +1456,9 @@
    "mins": 126,
    "ok": true
   },
-  "CO91fgjFOHY": {
-   "mins": 128,
-   "ok": true
+  "EVMwFiRW6iE": {
+   "mins": null,
+   "ok": false
   },
   "i8WAlo7cY94": {
    "mins": 120,
@@ -1483,10 +1487,6 @@
   "VUTPQYQYUjY": {
    "mins": 120,
    "ok": true
-  },
-  "vdB_aQBMEIc": {
-   "mins": null,
-   "ok": false
   },
   "d08ihj8g8v4": {
    "mins": null,
@@ -1880,6 +1880,10 @@
    "mins": 180,
    "ok": true
   },
+  "vvp9Cudv1pQ": {
+   "mins": null,
+   "ok": false
+  },
   "4obpD4aTlSU": {
    "mins": 177,
    "ok": true
@@ -2016,6 +2020,10 @@
    "mins": 178,
    "ok": true
   },
+  "pFB43NiRswI": {
+   "mins": 209,
+   "ok": true
+  },
   "ukRvowNXT5w": {
    "mins": 187,
    "ok": true
@@ -2040,8 +2048,8 @@
    "mins": 209,
    "ok": true
   },
-  "eL5vCQCEUAk": {
-   "mins": 187,
+  "ElY9PY-Ir2M": {
+   "mins": 35,
    "ok": true
   },
   "HZIR4ta29Yo": {
@@ -2066,10 +2074,6 @@
   },
   "Q-D6YUfC1M4": {
    "mins": 76,
-   "ok": true
-  },
-  "ca-723Sp2o8": {
-   "mins": 61,
    "ok": true
   },
   "4S8AYdGwfxg": {

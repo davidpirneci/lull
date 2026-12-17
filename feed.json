@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T16:00:02.719Z",
+ "updated": "2026-12-17T11:42:28.099Z",
  "items": [
+  {
+   "id": "Zg5pQhgT-bU",
+   "title": "The Library of the Painted Valley | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-17T11:00:14+00:00",
+   "mins": 214
+  },
+  {
+   "id": "ts2rMtoz8iQ",
+   "title": "the playlist to actually enter flowstate.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-17T07:32:38+00:00",
+   "mins": 67
+  },
+  {
+   "id": "YhH8zH9iFZ0",
+   "title": "Records & Roasts — A Vintage Espresso Playlist",
+   "channel": "Timeless Hour",
+   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
+   "station": "calm",
+   "published": "2026-12-17T05:15:25+00:00",
+   "mins": 22
+  },
+  {
+   "id": "V7XgOBYf3LQ",
+   "title": "xmas",
+   "channel": "nobody",
+   "channelId": "UCHRx3w9GE3r-iqpvIKsTgeQ",
+   "station": "calm",
+   "published": "2026-12-16T23:05:11+00:00",
+   "mins": 37
+  },
   {
    "id": "3cl74HWpxj0",
    "title": "Snowy Days Classical Music - Soft & Warm Classical Music | Mozart, Bach, Schubert...",
@@ -30,7 +66,7 @@
   },
   {
    "id": "cwpMzaVTTrg",
-   "title": "Classical Music for Travelling",
+   "title": "Classical Music for Travelling | the ideal playlist for trips by car, plane, train and more!",
    "channel": "HALIDONMUSIC",
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
@@ -299,15 +335,6 @@
    "mins": 63
   },
   {
-   "id": "iWY16FG3jgY",
-   "title": "The Library of Twin Columns | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-11T11:00:20+00:00",
-   "mins": 191
-  },
-  {
    "id": "gyQ4Bmjj2tk",
    "title": "music that will actually let you focus.",
    "channel": "Lucid State",
@@ -333,15 +360,6 @@
    "station": "minecraft",
    "published": "2026-12-10T19:03:00+00:00",
    "mins": 517
-  },
-  {
-   "id": "rfYoCV1CjbI",
-   "title": "music to focus and forget everything else.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-10T07:32:25+00:00",
-   "mins": 75
   },
   {
    "id": "0r9sQ_A_OR8",
@@ -803,15 +821,6 @@
    "mins": 660
   },
   {
-   "id": "b0NgPyziCQQ",
-   "title": "No rush—summer is over",
-   "channel": "Timeless Hour",
-   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
-   "station": "calm",
-   "published": "2026-11-06T05:15:19+00:00",
-   "mins": 72
-  },
-  {
    "id": "v0HLvoU1ZlA",
    "title": "Calm Waters | Peaceful Meditation Music - Ambient Soundscape From Heaven",
    "channel": "Astral Ambience",
@@ -900,15 +909,6 @@
    "station": "calm",
    "published": "2026-10-17T18:00:23+00:00",
    "mins": 26
-  },
-  {
-   "id": "xCxiZMBuNC4",
-   "title": "​",
-   "channel": "nobody",
-   "channelId": "UCHRx3w9GE3r-iqpvIKsTgeQ",
-   "station": "calm",
-   "published": "2026-10-12T19:20:22+00:00",
-   "mins": 28
   },
   {
    "id": "uqnY7Xsy1vk",
@@ -1380,6 +1380,10 @@
   }
  ],
  "checked": {
+  "ts2rMtoz8iQ": {
+   "mins": 67,
+   "ok": true
+  },
   "53STc52o7gM": {
    "mins": 76,
    "ok": true
@@ -1398,10 +1402,6 @@
   },
   "gyQ4Bmjj2tk": {
    "mins": 76,
-   "ok": true
-  },
-  "rfYoCV1CjbI": {
-   "mins": 75,
    "ok": true
   },
   "lknxJKPFqmQ": {
@@ -1728,6 +1728,10 @@
    "mins": 180,
    "ok": true
   },
+  "hf6WGMeC39Y": {
+   "mins": null,
+   "ok": false
+  },
   "xcwaQmA3sWc": {
    "mins": null,
    "ok": false
@@ -1908,6 +1912,10 @@
    "mins": 120,
    "ok": true
   },
+  "V7XgOBYf3LQ": {
+   "mins": 37,
+   "ok": true
+  },
   "i03eA09Hc1Q": {
    "mins": 22,
    "ok": true
@@ -1928,8 +1936,8 @@
    "mins": 26,
    "ok": true
   },
-  "xCxiZMBuNC4": {
-   "mins": 28,
+  "YhH8zH9iFZ0": {
+   "mins": 22,
    "ok": true
   },
   "QxilLL4VIYw": {
@@ -1962,10 +1970,6 @@
   },
   "L-EbGvFFlwg": {
    "mins": 22,
-   "ok": true
-  },
-  "b0NgPyziCQQ": {
-   "mins": 72,
    "ok": true
   },
   "cwpMzaVTTrg": {
@@ -2024,6 +2028,10 @@
    "mins": null,
    "ok": false
   },
+  "Zg5pQhgT-bU": {
+   "mins": 214,
+   "ok": true
+  },
   "TkSu08aqeaA": {
    "mins": 206,
    "ok": true
@@ -2042,14 +2050,6 @@
   },
   "gtmlHMnFhcs": {
    "mins": 209,
-   "ok": true
-  },
-  "uTeVLZxh0Ic": {
-   "mins": null,
-   "ok": false
-  },
-  "iWY16FG3jgY": {
-   "mins": 191,
    "ok": true
   },
   "ElY9PY-Ir2M": {

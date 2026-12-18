@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T11:42:28.099Z",
+ "updated": "2026-12-18T11:21:56.661Z",
  "items": [
+  {
+   "id": "Mc2yqdpgQaI",
+   "title": "The Library of a Thousand Spines | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-18T11:00:34+00:00",
+   "mins": 205
+  },
+  {
+   "id": "0JJTWGf1Dmo",
+   "title": "Windows96 - A.M.",
+   "channel": "Windows96",
+   "channelId": "UCUv2Q_X1VNxF_9elEGi05rQ",
+   "station": "vapor",
+   "published": "2026-12-18T02:00:06+00:00",
+   "mins": 43
+  },
+  {
+   "id": "wnTRZv9HW8U",
+   "title": "Deep Work Music — Cold Clear Night to Code, Study & Leave the Noise Outside",
+   "channel": "MERSO",
+   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
+   "station": "calm",
+   "published": "2026-12-17T14:33:40+00:00",
+   "mins": 154
+  },
+  {
+   "id": "lp-uOMB_oFo",
+   "title": "Flow State Deep Work | Ambient Focus Music For A Quiet Morning In A Misty Forest Office",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-17T13:12:03+00:00",
+   "mins": 126
+  },
   {
    "id": "Zg5pQhgT-bU",
    "title": "The Library of the Painted Valley | classical music for deep work, no lyrics",
@@ -281,15 +317,6 @@
    "mins": 120
   },
   {
-   "id": "gtmlHMnFhcs",
-   "title": "The Library of the Sunlit Nave | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-12T11:00:17+00:00",
-   "mins": 209
-  },
-  {
    "id": "Jyrw-DRYmWM",
    "title": "music to achieve hyper focus.",
    "channel": "Lucid State",
@@ -315,15 +342,6 @@
    "station": "classical",
    "published": "2026-12-11T13:06:10+00:00",
    "mins": 112
-  },
-  {
-   "id": "QkdBh6pCxI8",
-   "title": "Deep Work Music - Ultra Focus Music For Flow State & Intense Concentration 2026",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-11T13:02:36+00:00",
-   "mins": 126
   },
   {
    "id": "HkrobOgCeWg",
@@ -702,15 +720,6 @@
    "station": "calm",
    "published": "2026-11-23T05:15:18+00:00",
    "mins": 20
-  },
-  {
-   "id": "jFcNXm0jisE",
-   "title": "Deep Work Music — Calm, Still Night to Code, Study & Stay in the Zone",
-   "channel": "MERSO",
-   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
-   "station": "calm",
-   "published": "2026-11-22T11:00:37+00:00",
-   "mins": 180
   },
   {
    "id": "L-EbGvFFlwg",
@@ -1368,15 +1377,6 @@
    "station": "vapor",
    "published": "2023-05-12T18:00:18+00:00",
    "mins": 29
-  },
-  {
-   "id": "eyFfubvho4M",
-   "title": "Windows96 - How To See Through Walls",
-   "channel": "Windows96",
-   "channelId": "UCUv2Q_X1VNxF_9elEGi05rQ",
-   "station": "vapor",
-   "published": "2023-02-11T19:01:55+00:00",
-   "mins": 37
   }
  ],
  "checked": {
@@ -1404,6 +1404,10 @@
    "mins": 76,
    "ok": true
   },
+  "lp-uOMB_oFo": {
+   "mins": 126,
+   "ok": true
+  },
   "lknxJKPFqmQ": {
    "mins": 122,
    "ok": true
@@ -1422,10 +1426,6 @@
   },
   "j_9MgUyl8_4": {
    "mins": 120,
-   "ok": true
-  },
-  "QkdBh6pCxI8": {
-   "mins": 126,
    "ok": true
   },
   "uSGZlWXPnHU": {
@@ -1584,6 +1584,10 @@
    "mins": 58,
    "ok": true
   },
+  "0JJTWGf1Dmo": {
+   "mins": 43,
+   "ok": true
+  },
   "sIXmbFkwR8A": {
    "mins": 4,
    "ok": false
@@ -1610,14 +1614,6 @@
   },
   "fjiQX74gqpk": {
    "mins": 34,
-   "ok": true
-  },
-  "0xczRBwcy5o": {
-   "mins": 3,
-   "ok": false
-  },
-  "eyFfubvho4M": {
-   "mins": 37,
    "ok": true
   },
   "_7Nh4n1b1e8": {
@@ -1860,6 +1856,10 @@
    "mins": 120,
    "ok": true
   },
+  "wnTRZv9HW8U": {
+   "mins": 154,
+   "ok": true
+  },
   "k5bemX7zmRA": {
    "mins": 180,
    "ok": true
@@ -1877,10 +1877,6 @@
    "ok": true
   },
   "gH7hGl6QrSg": {
-   "mins": 180,
-   "ok": true
-  },
-  "jFcNXm0jisE": {
    "mins": 180,
    "ok": true
   },
@@ -2024,6 +2020,10 @@
    "mins": 132,
    "ok": true
   },
+  "Mc2yqdpgQaI": {
+   "mins": 205,
+   "ok": true
+  },
   "LsM6jnGFqBk": {
    "mins": null,
    "ok": false
@@ -2046,10 +2046,6 @@
   },
   "mAUpecJne5o": {
    "mins": 196,
-   "ok": true
-  },
-  "gtmlHMnFhcs": {
-   "mins": 209,
    "ok": true
   },
   "ElY9PY-Ir2M": {

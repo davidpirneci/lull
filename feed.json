@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-18T11:21:56.661Z",
+ "updated": "2026-12-19T10:48:05.465Z",
  "items": [
+  {
+   "id": "FPQB3_o46QU",
+   "title": "music that will actually let you focus.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-19T07:42:12+00:00",
+   "mins": 72
+  },
+  {
+   "id": "9-qjW93WHRw",
+   "title": "music to enter flowstate.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-19T07:39:42+00:00",
+   "mins": 68
+  },
+  {
+   "id": "s5Qz9guwD0k",
+   "title": "coding music that makes hours feel like minutes | synthwave music",
+   "channel": "Chill Music Lab",
+   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+   "station": "calm",
+   "published": "2026-12-18T15:16:42+00:00",
+   "mins": 174
+  },
+  {
+   "id": "cNu94ksckZw",
+   "title": "Winter Adagios - The Gentle Beauty of Winter in Classical Music | Bach, Mozart, Rachmaninoff",
+   "channel": "Essential Classics",
+   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
+   "station": "classical",
+   "published": "2026-12-18T13:24:37+00:00",
+   "mins": 145
+  },
+  {
+   "id": "QTDUA72_2wU",
+   "title": "Flow State Deep Work | Deep Focus Music For A Quiet Morning In A Snowy Forest Office",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-18T13:01:50+00:00",
+   "mins": 124
+  },
+  {
+   "id": "fHmNt9WyiX0",
+   "title": "Baroque Choral Music | Bach, Handel, Purcell, Biber, Palestrina",
+   "channel": "HALIDONMUSIC",
+   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
+   "station": "classical",
+   "published": "2026-12-18T12:00:19+00:00",
+   "mins": 181
+  },
   {
    "id": "Mc2yqdpgQaI",
    "title": "The Library of a Thousand Spines | classical music for deep work, no lyrics",
@@ -308,24 +362,6 @@
    "mins": 670
   },
   {
-   "id": "j_9MgUyl8_4",
-   "title": "Deep Work Music | Tropical Lagoon Ambience For Coding, Writing, And Uninterrupted Focus",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-12T13:02:39+00:00",
-   "mins": 120
-  },
-  {
-   "id": "Jyrw-DRYmWM",
-   "title": "music to achieve hyper focus.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-12T07:51:34+00:00",
-   "mins": 74
-  },
-  {
    "id": "mkK79PIjFtc",
    "title": "Deep Work Music - Ambient Music For Focus And Deep Concentration At Work",
    "channel": "Deep Citadel",
@@ -351,15 +387,6 @@
    "station": "classical",
    "published": "2026-12-11T12:00:16+00:00",
    "mins": 63
-  },
-  {
-   "id": "gyQ4Bmjj2tk",
-   "title": "music that will actually let you focus.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-11T07:32:28+00:00",
-   "mins": 76
   },
   {
    "id": "qAOzk1GISio",
@@ -533,24 +560,6 @@
    "mins": 174
   },
   {
-   "id": "0xyOF-bq_uI",
-   "title": "Christmas with Vivaldi - Classical Music that Sounds like Winter Magic",
-   "channel": "Essential Classics",
-   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
-   "station": "classical",
-   "published": "2026-12-04T13:00:18+00:00",
-   "mins": 132
-  },
-  {
-   "id": "A4zMh0Z6rdo",
-   "title": "Vivaldi: L'Estro Armonico Op. 3 | All 12 Violin Concertos",
-   "channel": "HALIDONMUSIC",
-   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "station": "classical",
-   "published": "2026-12-04T12:00:12+00:00",
-   "mins": 100
-  },
-  {
    "id": "uIwByPKcnjM",
    "title": "Deep Work Music — Lights on the Water to Code, Study & Work Without Looking Up",
    "channel": "MERSO",
@@ -648,15 +657,6 @@
    "station": "calm",
    "published": "2026-11-27T13:45:59+00:00",
    "mins": 180
-  },
-  {
-   "id": "89tsZP_Q9jk",
-   "title": "Vice City Vibes — Chillwave & Synthwave Mix to Relax & Unwind — No AI Music",
-   "channel": "Chill Music Lab",
-   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-   "station": "calm",
-   "published": "2026-11-27T12:24:12+00:00",
-   "mins": 120
   },
   {
    "id": "VRLFN6Hvps8",
@@ -1380,6 +1380,14 @@
   }
  ],
  "checked": {
+  "FPQB3_o46QU": {
+   "mins": 72,
+   "ok": true
+  },
+  "9-qjW93WHRw": {
+   "mins": 68,
+   "ok": true
+  },
   "ts2rMtoz8iQ": {
    "mins": 67,
    "ok": true
@@ -1396,12 +1404,8 @@
    "mins": 75,
    "ok": true
   },
-  "Jyrw-DRYmWM": {
-   "mins": 74,
-   "ok": true
-  },
-  "gyQ4Bmjj2tk": {
-   "mins": 76,
+  "QTDUA72_2wU": {
+   "mins": 124,
    "ok": true
   },
   "lp-uOMB_oFo": {
@@ -1422,10 +1426,6 @@
   },
   "UUiDRcr87JM": {
    "mins": 126,
-   "ok": true
-  },
-  "j_9MgUyl8_4": {
-   "mins": 120,
    "ok": true
   },
   "uSGZlWXPnHU": {
@@ -1455,6 +1455,10 @@
   "fA0bRsYXUpQ": {
    "mins": 126,
    "ok": true
+  },
+  "1Jis5Pddips": {
+   "mins": null,
+   "ok": false
   },
   "2T0bV1E6zxA": {
    "mins": null,
@@ -1880,6 +1884,10 @@
    "mins": 180,
    "ok": true
   },
+  "s5Qz9guwD0k": {
+   "mins": 174,
+   "ok": true
+  },
   "1Kl0kO13cY0": {
    "mins": 104,
    "ok": true
@@ -1902,10 +1910,6 @@
   },
   "iFmQxeSgSTc": {
    "mins": 132,
-   "ok": true
-  },
-  "89tsZP_Q9jk": {
-   "mins": 120,
    "ok": true
   },
   "V7XgOBYf3LQ": {
@@ -1968,6 +1972,10 @@
    "mins": 22,
    "ok": true
   },
+  "fHmNt9WyiX0": {
+   "mins": 181,
+   "ok": true
+  },
   "cwpMzaVTTrg": {
    "mins": 131,
    "ok": true
@@ -1988,12 +1996,8 @@
    "mins": 120,
    "ok": true
   },
-  "Z6cHzdciti8": {
-   "mins": 5,
-   "ok": false
-  },
-  "A4zMh0Z6rdo": {
-   "mins": 100,
+  "cNu94ksckZw": {
+   "mins": 145,
    "ok": true
   },
   "3cl74HWpxj0": {
@@ -2014,10 +2018,6 @@
   },
   "SpYCLHJdKFM": {
    "mins": 117,
-   "ok": true
-  },
-  "0xyOF-bq_uI": {
-   "mins": 132,
    "ok": true
   },
   "Mc2yqdpgQaI": {

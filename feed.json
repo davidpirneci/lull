@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-19T10:48:05.465Z",
+ "updated": "2026-12-20T10:51:37.289Z",
  "items": [
+  {
+   "id": "MGYHntUmlw8",
+   "title": "music to focus for hours.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-20T07:32:05+00:00",
+   "mins": 71
+  },
+  {
+   "id": "aG_ZviaQgSw",
+   "title": "don't stay up any longer... (minecraft music w/ fire, snow)",
+   "channel": "Drift Away Ambience",
+   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
+   "station": "minecraft",
+   "published": "2026-12-19T20:19:32+00:00",
+   "mins": 536
+  },
+  {
+   "id": "jYemDkqOniU",
+   "title": "Deep Work Music For Long Coding Sessions | Ambient Focus Beats At An Oceanfront Desk",
+   "channel": "Deep Citadel",
+   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
+   "station": "focus",
+   "published": "2026-12-19T13:56:24+00:00",
+   "mins": 122
+  },
+  {
+   "id": "FPag8vWfdbU",
+   "title": "Ambient Focus Music | A Misty Forest Office For Quiet Reading And Uninterrupted Work",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-19T13:03:46+00:00",
+   "mins": 127
+  },
+  {
+   "id": "L5AMMy_V-Ys",
+   "title": "The Library of the Iron Atlas | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-19T11:00:08+00:00",
+   "mins": 211
+  },
   {
    "id": "FPQB3_o46QU",
    "title": "music that will actually let you focus.",
@@ -317,15 +362,6 @@
    "mins": 22
   },
   {
-   "id": "UUiDRcr87JM",
-   "title": "Deep Work Music | Underwater Office Ambience For Deep Focus & Maximum Productivity",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-13T13:02:20+00:00",
-   "mins": 126
-  },
-  {
    "id": "k5bemX7zmRA",
    "title": "Deep Work Music — First Light to Code, Study & Start Before the World Does",
    "channel": "MERSO",
@@ -333,24 +369,6 @@
    "station": "calm",
    "published": "2026-12-13T11:30:03+00:00",
    "mins": 180
-  },
-  {
-   "id": "mAUpecJne5o",
-   "title": "The Library of Golden Arches | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-13T11:00:36+00:00",
-   "mins": 196
-  },
-  {
-   "id": "OKXjUPo8dvo",
-   "title": "playlist to enter flowstate.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-13T07:32:23+00:00",
-   "mins": 75
   },
   {
    "id": "zQhh3SoVAd8",
@@ -524,15 +542,6 @@
    "mins": 568
   },
   {
-   "id": "fA0bRsYXUpQ",
-   "title": "Deep Work Music For Ultimate Focus & Productivity | Ambient Beats For Deep Concentration",
-   "channel": "Deep Citadel",
-   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
-   "station": "focus",
-   "published": "2026-12-05T13:57:00+00:00",
-   "mins": 126
-  },
-  {
    "id": "ZqNb32CoR48",
    "title": "Macroblank - 黒い剣士",
    "channel": "Macroblank",
@@ -567,15 +576,6 @@
    "station": "calm",
    "published": "2026-12-04T11:30:09+00:00",
    "mins": 180
-  },
-  {
-   "id": "2r9k0Os8zQQ",
-   "title": "don't worry, it gets better... (minecraft music w/ rain)",
-   "channel": "Drift Away Ambience",
-   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
-   "station": "minecraft",
-   "published": "2026-12-02T18:08:38+00:00",
-   "mins": 531
   },
   {
    "id": "TiYQdSs7sV0",
@@ -1380,6 +1380,10 @@
   }
  ],
  "checked": {
+  "MGYHntUmlw8": {
+   "mins": 71,
+   "ok": true
+  },
   "FPQB3_o46QU": {
    "mins": 72,
    "ok": true
@@ -1400,8 +1404,8 @@
    "mins": 76,
    "ok": true
   },
-  "OKXjUPo8dvo": {
-   "mins": 75,
+  "FPag8vWfdbU": {
+   "mins": 127,
    "ok": true
   },
   "QTDUA72_2wU": {
@@ -1424,8 +1428,8 @@
    "mins": 124,
    "ok": true
   },
-  "UUiDRcr87JM": {
-   "mins": 126,
+  "jYemDkqOniU": {
+   "mins": 122,
    "ok": true
   },
   "uSGZlWXPnHU": {
@@ -1448,13 +1452,9 @@
    "mins": 123,
    "ok": true
   },
-  "5nA3C7N_Trw": {
+  "jcHfuIxq_k8": {
    "mins": null,
    "ok": false
-  },
-  "fA0bRsYXUpQ": {
-   "mins": 126,
-   "ok": true
   },
   "1Jis5Pddips": {
    "mins": null,
@@ -1471,10 +1471,6 @@
   "i8WAlo7cY94": {
    "mins": 120,
    "ok": true
-  },
-  "OHI7WeHFbIA": {
-   "mins": null,
-   "ok": false
   },
   "ha0GuyBBgo4": {
    "mins": null,
@@ -1728,6 +1724,10 @@
    "mins": 180,
    "ok": true
   },
+  "aG_ZviaQgSw": {
+   "mins": 536,
+   "ok": true
+  },
   "hf6WGMeC39Y": {
    "mins": null,
    "ok": false
@@ -1754,10 +1754,6 @@
   },
   "XM8npc74D3s": {
    "mins": 558,
-   "ok": true
-  },
-  "2r9k0Os8zQQ": {
-   "mins": 531,
    "ok": true
   },
   "n1gIE6ydUsc": {
@@ -2020,13 +2016,29 @@
    "mins": 117,
    "ok": true
   },
+  "wdQrqbQT6qc": {
+   "mins": null,
+   "ok": false
+  },
+  "WWaXNX0WbCw": {
+   "mins": null,
+   "ok": false
+  },
+  "SmpZcnArtn0": {
+   "mins": null,
+   "ok": false
+  },
+  "v0PCviwDX-I": {
+   "mins": null,
+   "ok": false
+  },
+  "L5AMMy_V-Ys": {
+   "mins": 211,
+   "ok": true
+  },
   "Mc2yqdpgQaI": {
    "mins": 205,
    "ok": true
-  },
-  "LsM6jnGFqBk": {
-   "mins": null,
-   "ok": false
   },
   "Zg5pQhgT-bU": {
    "mins": 214,
@@ -2042,10 +2054,6 @@
   },
   "ukRvowNXT5w": {
    "mins": 187,
-   "ok": true
-  },
-  "mAUpecJne5o": {
-   "mins": 196,
    "ok": true
   },
   "ElY9PY-Ir2M": {

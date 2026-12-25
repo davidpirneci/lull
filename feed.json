@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24T12:30:16.414Z",
+ "updated": "2026-12-25T12:15:59.032Z",
  "items": [
+  {
+   "id": "VxGvlX4G_zY",
+   "title": "New Year's Eve Classical Music to Celebrate 2026 and the Beginning of 2027",
+   "channel": "HALIDONMUSIC",
+   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
+   "station": "classical",
+   "published": "2026-12-25T12:00:13+00:00",
+   "mins": 89
+  },
+  {
+   "id": "VKKd_tTwDk8",
+   "title": "The Library of the Sleeping Whale | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-25T11:00:39+00:00",
+   "mins": 181
+  },
+  {
+   "id": "_8L1w4kUwhM",
+   "title": "playlist to enter flowstate.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-25T09:32:37+00:00",
+   "mins": 70
+  },
+  {
+   "id": "0d_WosSllYw",
+   "title": "Deep Work Music For Coding | Ultra Focus Music With Soft Piano And Warm Ambient Pads",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-24T13:01:38+00:00",
+   "mins": 123
+  },
   {
    "id": "xKkvgf-o7kY",
    "title": "The Library of the Carved Gate | classical music for deep work, no lyrics",
@@ -236,15 +272,6 @@
    "mins": 127
   },
   {
-   "id": "L5AMMy_V-Ys",
-   "title": "The Library of the Iron Atlas | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-19T11:00:08+00:00",
-   "mins": 211
-  },
-  {
    "id": "FPQB3_o46QU",
    "title": "music that will actually let you focus.",
    "channel": "Lucid State",
@@ -279,15 +306,6 @@
    "station": "classical",
    "published": "2026-12-18T13:24:37+00:00",
    "mins": 145
-  },
-  {
-   "id": "QTDUA72_2wU",
-   "title": "Flow State Deep Work | Deep Focus Music For A Quiet Morning In A Snowy Forest Office",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-18T13:01:50+00:00",
-   "mins": 124
   },
   {
    "id": "fHmNt9WyiX0",
@@ -461,15 +479,6 @@
    "mins": 228
   },
   {
-   "id": "43mL46kQfos",
-   "title": "music that will get you into flowstate.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-14T07:48:21+00:00",
-   "mins": 76
-  },
-  {
    "id": "QxilLL4VIYw",
    "title": "The Armchair Hour — Coffee & Soft Jazz",
    "channel": "Timeless Hour",
@@ -513,15 +522,6 @@
    "station": "classical",
    "published": "2026-12-11T13:06:10+00:00",
    "mins": 112
-  },
-  {
-   "id": "HkrobOgCeWg",
-   "title": "Piano & Instrumental Christmas Music",
-   "channel": "HALIDONMUSIC",
-   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "station": "classical",
-   "published": "2026-12-11T12:00:16+00:00",
-   "mins": 63
   },
   {
    "id": "qAOzk1GISio",
@@ -1380,6 +1380,10 @@
   }
  ],
  "checked": {
+  "_8L1w4kUwhM": {
+   "mins": 70,
+   "ok": true
+  },
   "MGYHntUmlw8": {
    "mins": 71,
    "ok": true
@@ -1400,8 +1404,8 @@
    "mins": 76,
    "ok": true
   },
-  "43mL46kQfos": {
-   "mins": 76,
+  "0d_WosSllYw": {
+   "mins": 123,
    "ok": true
   },
   "Tr4OgBQs16U": {
@@ -1422,10 +1426,6 @@
   },
   "FPag8vWfdbU": {
    "mins": 127,
-   "ok": true
-  },
-  "QTDUA72_2wU": {
-   "mins": 124,
    "ok": true
   },
   "jYemDkqOniU": {
@@ -1452,6 +1452,10 @@
    "mins": 123,
    "ok": true
   },
+  "2kc1uOTaZIU": {
+   "mins": null,
+   "ok": false
+  },
   "X9OSpM3Ydrc": {
    "mins": null,
    "ok": false
@@ -1473,10 +1477,6 @@
    "ok": false
   },
   "jcHfuIxq_k8": {
-   "mins": null,
-   "ok": false
-  },
-  "1Jis5Pddips": {
    "mins": null,
    "ok": false
   },
@@ -1964,6 +1964,10 @@
    "mins": 20,
    "ok": true
   },
+  "VxGvlX4G_zY": {
+   "mins": 89,
+   "ok": true
+  },
   "t6qYoGK-38g": {
    "mins": 126,
    "ok": true
@@ -1982,10 +1986,6 @@
   },
   "rgAhzN8pbP8": {
    "mins": 144,
-   "ok": true
-  },
-  "HkrobOgCeWg": {
-   "mins": 63,
    "ok": true
   },
   "w6Yp3XJGSHU": {
@@ -2012,6 +2012,10 @@
    "mins": 135,
    "ok": true
   },
+  "VKKd_tTwDk8": {
+   "mins": 181,
+   "ok": true
+  },
   "xKkvgf-o7kY": {
    "mins": 208,
    "ok": true
@@ -2030,26 +2034,6 @@
   },
   "HiC7wYxXrUg": {
    "mins": 212,
-   "ok": true
-  },
-  "wdQrqbQT6qc": {
-   "mins": null,
-   "ok": false
-  },
-  "WWaXNX0WbCw": {
-   "mins": null,
-   "ok": false
-  },
-  "SmpZcnArtn0": {
-   "mins": null,
-   "ok": false
-  },
-  "v0PCviwDX-I": {
-   "mins": null,
-   "ok": false
-  },
-  "L5AMMy_V-Ys": {
-   "mins": 211,
    "ok": true
   },
   "ElY9PY-Ir2M": {

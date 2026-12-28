@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-27T11:49:34.971Z",
+ "updated": "2026-12-28T14:21:23.044Z",
  "items": [
+  {
+   "id": "Km3mveRu_m4",
+   "title": "Music for Work — Deep Focus Mix for Programming, Coding",
+   "channel": "Chill Music Lab",
+   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+   "station": "calm",
+   "published": "2026-12-28T13:10:25+00:00",
+   "mins": 130
+  },
+  {
+   "id": "xunE8TE7Oa8",
+   "title": "Flow State Deep Work | Soft Piano And Warm Ambient Pads By The River Under A Sky Full Of Stars",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-28T13:01:23+00:00",
+   "mins": 124
+  },
+  {
+   "id": "nVk6cGK4psE",
+   "title": "Quiet Days - Relaxing Classical Music Between Christmas and New Year | Bach, Mozart, Vivaldi...",
+   "channel": "Essential Classics",
+   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
+   "station": "classical",
+   "published": "2026-12-28T13:00:22+00:00",
+   "mins": 143
+  },
+  {
+   "id": "w9EtqIMvpjI",
+   "title": "you can finally call it a night… (minecraft music w/ gentle rain)",
+   "channel": "CozyCraft",
+   "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
+   "station": "minecraft",
+   "published": "2026-12-28T12:00:31+00:00",
+   "mins": 660
+  },
+  {
+   "id": "h90NqgT4gyI",
+   "title": "The Best of Jean Sibelius",
+   "channel": "HALIDONMUSIC",
+   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
+   "station": "classical",
+   "published": "2026-12-28T12:00:16+00:00",
+   "mins": 197
+  },
+  {
+   "id": "ngos06qBktc",
+   "title": "Focus Music For Overthinking -  ADHD Relief Music for Studying, Concentration and Learning",
+   "channel": "Quiet Quest",
+   "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
+   "station": "calm",
+   "published": "2026-12-28T12:00:08+00:00",
+   "mins": 240
+  },
+  {
+   "id": "7YBXJp5JKzQ",
+   "title": "The Library of the Marble Muse | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-28T11:00:24+00:00",
+   "mins": 211
+  },
+  {
+   "id": "VFzctILZYYY",
+   "title": "Deep Work Music — City Lights Below to Code & Study (Pomodoro 50/10)",
+   "channel": "MERSO",
+   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
+   "station": "calm",
+   "published": "2026-12-28T11:00:03+00:00",
+   "mins": 180
+  },
+  {
+   "id": "U8HobdAqDA8",
+   "title": "music that will get you into flowstate.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2026-12-28T09:32:32+00:00",
+   "mins": 70
+  },
+  {
+   "id": "WmtZPmDcxTA",
+   "title": "By the Fireplace — Cozy Coffee Jazz",
+   "channel": "Timeless Hour",
+   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
+   "station": "calm",
+   "published": "2026-12-28T05:15:26+00:00",
+   "mins": 22
+  },
+  {
+   "id": "2BSNVKMy57A",
+   "title": "Far Away | Atmospheric Ambient Music - Meditative Space Soundscape When the Night Opens Up",
+   "channel": "Astral Ambience",
+   "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
+   "station": "calm",
+   "published": "2026-12-27T16:59:49+00:00",
+   "mins": 120
+  },
+  {
+   "id": "pZt3nJZf-i8",
+   "title": "Deep Work Music For Coding | Warm Ambient Pads And Soft Piano With A Waterfall View",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-27T13:01:43+00:00",
+   "mins": 125
+  },
   {
    "id": "JWbclqmz1BI",
    "title": "The Library of the Mapmaker's Wall | classical music for deep work, no lyrics",
@@ -173,15 +281,6 @@
    "mins": 180
   },
   {
-   "id": "3bwk8XjuyF4",
-   "title": "Ambient Focus Music For Deep Work And Concentration To Improve Your Daily Work Session Flow",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-22T13:02:00+00:00",
-   "mins": 122
-  },
-  {
    "id": "w6Yp3XJGSHU",
    "title": "A Cozy Little Christmas - Relaxing Piano Music | Chopin, Debussy, Beethoven...",
    "channel": "Essential Classics",
@@ -189,15 +288,6 @@
    "station": "classical",
    "published": "2026-12-22T12:52:00+00:00",
    "mins": 121
-  },
-  {
-   "id": "Tyd1mVQ04BA",
-   "title": "The Library of the Golden Organ | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-22T11:00:36+00:00",
-   "mins": 206
   },
   {
    "id": "gzG1TsELPXM",
@@ -216,15 +306,6 @@
    "station": "focus",
    "published": "2026-12-21T15:10:40+00:00",
    "mins": 120
-  },
-  {
-   "id": "eYkGSVlFr3c",
-   "title": "Ambient Focus Music For Deep Work Sessions | Calm Neural Flow State Soundscapes",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-21T13:02:50+00:00",
-   "mins": 121
   },
   {
    "id": "uAmSH2iYwaU",
@@ -434,15 +515,6 @@
    "mins": 35
   },
   {
-   "id": "53STc52o7gM",
-   "title": "music to focus for hours.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-15T07:46:42+00:00",
-   "mins": 76
-  },
-  {
    "id": "4obpD4aTlSU",
    "title": "music for intense coding & vibe coding | pomodoro 50/10",
    "channel": "Chill Music Lab",
@@ -486,15 +558,6 @@
    "station": "minecraft",
    "published": "2026-12-14T12:00:43+00:00",
    "mins": 660
-  },
-  {
-   "id": "rgAhzN8pbP8",
-   "title": "Winter Classical Music | with videos of magical, snow-covered woods",
-   "channel": "HALIDONMUSIC",
-   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "station": "classical",
-   "published": "2026-12-14T12:00:36+00:00",
-   "mins": 144
   },
   {
    "id": "XbR7vVr4-UE",
@@ -569,15 +632,6 @@
    "mins": 517
   },
   {
-   "id": "0r9sQ_A_OR8",
-   "title": "Family Christmas - Relaxing Cozy Classical Music for Christmas | Vivaldi, Mozart, Bach...",
-   "channel": "Essential Classics",
-   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
-   "station": "classical",
-   "published": "2026-12-09T14:20:11+00:00",
-   "mins": 135
-  },
-  {
    "id": "4Xb2-9_J0FY",
    "title": "Deep Work Music For Focus - Ambient Concentration Music For Studying And Productivity",
    "channel": "Deep Citadel",
@@ -585,15 +639,6 @@
    "station": "focus",
    "published": "2026-12-09T13:56:27+00:00",
    "mins": 121
-  },
-  {
-   "id": "0dDUasEb4gE",
-   "title": "chill playlist for getting things done without rush.",
-   "channel": "Chill Music Lab",
-   "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-   "station": "calm",
-   "published": "2026-12-09T12:03:54+00:00",
-   "mins": 110
   },
   {
    "id": "977UgXCWFog",
@@ -659,15 +704,6 @@
    "mins": 120
   },
   {
-   "id": "y6m-6BE2YW8",
-   "title": "Deep Work Music — Quiet Snowfall to Code, Study & Work by Lamplight",
-   "channel": "MERSO",
-   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
-   "station": "calm",
-   "published": "2026-12-01T14:48:03+00:00",
-   "mins": 176
-  },
-  {
    "id": "W8Yfn5Ohsmk",
    "title": "THE EMPTY STATION — Ambient Music from the Far Coast",
    "channel": "Ambient Outpost",
@@ -702,15 +738,6 @@
    "station": "calm",
    "published": "2026-11-30T08:00:09+00:00",
    "mins": 122
-  },
-  {
-   "id": "DKQXQOTfT1s",
-   "title": "At the Counter — Italian Café Jazz Moments",
-   "channel": "Timeless Hour",
-   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
-   "station": "calm",
-   "published": "2026-11-30T05:15:06+00:00",
-   "mins": 20
   },
   {
    "id": "VRLFN6Hvps8",
@@ -794,15 +821,6 @@
    "mins": 234
   },
   {
-   "id": "iCBKtr0PYgY",
-   "title": "it's been a long day, hasn't it… (minecraft music & ambience)",
-   "channel": "CozyCraft",
-   "channelId": "UCeu6U67OzJhV1KwBansH3Dg",
-   "station": "minecraft",
-   "published": "2026-11-16T12:00:05+00:00",
-   "mins": 660
-  },
-  {
    "id": "HvNonNc5Oxg",
    "title": "Peaceful Autumn - Soft Piano Session for Deep Focus, Study & Relaxation",
    "channel": "Giuseppe Centonze",
@@ -837,24 +855,6 @@
    "station": "calm",
    "published": "2026-11-10T22:34:58+00:00",
    "mins": 44
-  },
-  {
-   "id": "hZp6yTZ7Gus",
-   "title": "ADHD Relief Music - Study Music For Focus - Background Music For Work & Deep Concentration",
-   "channel": "Quiet Quest",
-   "channelId": "UC1dVfl5-I98WX3yCy8IJQMg",
-   "station": "calm",
-   "published": "2026-11-09T12:00:13+00:00",
-   "mins": 234
-  },
-  {
-   "id": "v0HLvoU1ZlA",
-   "title": "Calm Waters | Peaceful Meditation Music - Ambient Soundscape From Heaven",
-   "channel": "Astral Ambience",
-   "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
-   "station": "calm",
-   "published": "2026-11-05T19:08:15+00:00",
-   "mins": 120
   },
   {
    "id": "GdlTU3tx2u0",
@@ -1380,6 +1380,10 @@
   }
  ],
  "checked": {
+  "U8HobdAqDA8": {
+   "mins": 70,
+   "ok": true
+  },
   "_8L1w4kUwhM": {
    "mins": 70,
    "ok": true
@@ -1400,8 +1404,12 @@
    "mins": 67,
    "ok": true
   },
-  "53STc52o7gM": {
-   "mins": 76,
+  "xunE8TE7Oa8": {
+   "mins": 124,
+   "ok": true
+  },
+  "pZt3nJZf-i8": {
+   "mins": 125,
    "ok": true
   },
   "i9895sOnonw": {
@@ -1418,14 +1426,6 @@
   },
   "Tr4OgBQs16U": {
    "mins": 122,
-   "ok": true
-  },
-  "3bwk8XjuyF4": {
-   "mins": 122,
-   "ok": true
-  },
-  "eYkGSVlFr3c": {
-   "mins": 121,
    "ok": true
   },
   "p8DrPdj-Jmk": {
@@ -1451,6 +1451,10 @@
   "4Xb2-9_J0FY": {
    "mins": 121,
    "ok": true
+  },
+  "w37pEcjRn34": {
+   "mins": null,
+   "ok": false
   },
   "KmUTzMCHdy8": {
    "mins": null,
@@ -1720,6 +1724,10 @@
    "mins": 180,
    "ok": true
   },
+  "Y4O2sVZaLwo": {
+   "mins": null,
+   "ok": false
+  },
   "37CC1qGsCMQ": {
    "mins": 508,
    "ok": true
@@ -1752,6 +1760,10 @@
    "mins": 517,
    "ok": true
   },
+  "w9EtqIMvpjI": {
+   "mins": 660,
+   "ok": true
+  },
   "jOcrMJvFiec": {
    "mins": 660,
    "ok": true
@@ -1772,8 +1784,8 @@
    "mins": 660,
    "ok": true
   },
-  "iCBKtr0PYgY": {
-   "mins": 660,
+  "ngos06qBktc": {
+   "mins": 240,
    "ok": true
   },
   "uAmSH2iYwaU": {
@@ -1793,10 +1805,6 @@
    "ok": true
   },
   "vGaZXoBnnyQ": {
-   "mins": 234,
-   "ok": true
-  },
-  "hZp6yTZ7Gus": {
    "mins": 234,
    "ok": true
   },
@@ -1828,6 +1836,10 @@
    "mins": 123,
    "ok": true
   },
+  "2BSNVKMy57A": {
+   "mins": 120,
+   "ok": true
+  },
   "x36wLFGYjVk": {
    "mins": 120,
    "ok": true
@@ -1848,8 +1860,8 @@
    "mins": 120,
    "ok": true
   },
-  "v0HLvoU1ZlA": {
-   "mins": 120,
+  "VFzctILZYYY": {
+   "mins": 180,
    "ok": true
   },
   "CPc7g3F03Qg": {
@@ -1872,8 +1884,8 @@
    "mins": 180,
    "ok": true
   },
-  "y6m-6BE2YW8": {
-   "mins": 176,
+  "Km3mveRu_m4": {
+   "mins": 130,
    "ok": true
   },
   "ZOQ-LImuUWo": {
@@ -1900,10 +1912,6 @@
    "mins": 177,
    "ok": true
   },
-  "0dDUasEb4gE": {
-   "mins": 110,
-   "ok": true
-  },
   "V7XgOBYf3LQ": {
    "mins": 37,
    "ok": true
@@ -1926,6 +1934,10 @@
   },
   "Jt3JydNhUjo": {
    "mins": 26,
+   "ok": true
+  },
+  "WmtZPmDcxTA": {
+   "mins": 22,
    "ok": true
   },
   "Ig9pi2z3iDY": {
@@ -1952,12 +1964,8 @@
    "mins": 20,
    "ok": true
   },
-  "wsug89vWGrI": {
-   "mins": 19,
-   "ok": false
-  },
-  "DKQXQOTfT1s": {
-   "mins": 20,
+  "h90NqgT4gyI": {
+   "mins": 197,
    "ok": true
   },
   "VxGvlX4G_zY": {
@@ -1980,8 +1988,8 @@
    "mins": 131,
    "ok": true
   },
-  "rgAhzN8pbP8": {
-   "mins": 144,
+  "nVk6cGK4psE": {
+   "mins": 143,
    "ok": true
   },
   "w6Yp3XJGSHU": {
@@ -2004,8 +2012,8 @@
    "mins": 112,
    "ok": true
   },
-  "0r9sQ_A_OR8": {
-   "mins": 135,
+  "7YBXJp5JKzQ": {
+   "mins": 211,
    "ok": true
   },
   "JWbclqmz1BI": {
@@ -2026,10 +2034,6 @@
   },
   "kefmCPYURRQ": {
    "mins": 182,
-   "ok": true
-  },
-  "Tyd1mVQ04BA": {
-   "mins": 206,
    "ok": true
   },
   "ElY9PY-Ir2M": {

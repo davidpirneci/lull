@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T14:21:23.044Z",
+ "updated": "2026-12-29T13:34:17.051Z",
  "items": [
+  {
+   "id": "pxLSTI8Yl-w",
+   "title": "Flow State Deep Work | Coding Focus Music With Soft Piano In A Glass Office By The Sea",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-29T13:01:01+00:00",
+   "mins": 122
+  },
+  {
+   "id": "eyZJZH7aVTY",
+   "title": "The Library of the Golden Zodiac | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-29T11:00:38+00:00",
+   "mins": 185
+  },
+  {
+   "id": "6rQzDoZmFec",
+   "title": "you can rest here tonight... (minecraft music w/ soft rain)",
+   "channel": "Drift Away Ambience",
+   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
+   "station": "minecraft",
+   "published": "2026-12-28T23:14:22+00:00",
+   "mins": 602
+  },
+  {
+   "id": "b0uZNgAjzDg",
+   "title": "BARRIER — Dark Ambient Music from the Restricted Zone",
+   "channel": "Ambient Outpost",
+   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
+   "station": "focus",
+   "published": "2026-12-28T15:50:43+00:00",
+   "mins": 120
+  },
   {
    "id": "Km3mveRu_m4",
    "title": "Music for Work — Deep Focus Mix for Programming, Coding",
@@ -236,15 +272,6 @@
    "mins": 576
   },
   {
-   "id": "Tr4OgBQs16U",
-   "title": "Ambient Focus Music For Deep Work | Soft Piano And Warm Pads In A Snowy Winter Office",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-23T13:04:08+00:00",
-   "mins": 122
-  },
-  {
    "id": "kD36K1Hvwo0",
    "title": "HYPERFOCUS | Dark Electronic Music to Keep You Locked In",
    "channel": "Chill Music Lab",
@@ -261,15 +288,6 @@
    "station": "classical",
    "published": "2026-12-23T12:00:04+00:00",
    "mins": 126
-  },
-  {
-   "id": "kefmCPYURRQ",
-   "title": "The Library of the Falling Sand | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-23T11:00:05+00:00",
-   "mins": 182
   },
   {
    "id": "CPc7g3F03Qg",
@@ -623,15 +641,6 @@
    "mins": 120
   },
   {
-   "id": "61zAt07N5us",
-   "title": "you're overthinking, just sleep... (minecraft music & rain, fireflies)",
-   "channel": "Drift Away Ambience",
-   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
-   "station": "minecraft",
-   "published": "2026-12-10T19:03:00+00:00",
-   "mins": 517
-  },
-  {
    "id": "4Xb2-9_J0FY",
    "title": "Deep Work Music For Focus - Ambient Concentration Music For Studying And Productivity",
    "channel": "Deep Citadel",
@@ -801,15 +810,6 @@
    "station": "house",
    "published": "2026-11-16T18:17:14+00:00",
    "mins": 61
-  },
-  {
-   "id": "ZEw9muuzzJc",
-   "title": "INTERCEPT — Ambient Music from a Secret Soviet Listening Post",
-   "channel": "Ambient Outpost",
-   "channelId": "UCdCdZg90LAvxLWpl-yEj0Og",
-   "station": "focus",
-   "published": "2026-11-16T15:52:18+00:00",
-   "mins": 240
   },
   {
    "id": "vGaZXoBnnyQ",
@@ -1404,6 +1404,10 @@
    "mins": 67,
    "ok": true
   },
+  "pxLSTI8Yl-w": {
+   "mins": 122,
+   "ok": true
+  },
   "xunE8TE7Oa8": {
    "mins": 124,
    "ok": true
@@ -1422,10 +1426,6 @@
   },
   "0d_WosSllYw": {
    "mins": 123,
-   "ok": true
-  },
-  "Tr4OgBQs16U": {
-   "mins": 122,
    "ok": true
   },
   "p8DrPdj-Jmk": {
@@ -1450,6 +1450,14 @@
   },
   "4Xb2-9_J0FY": {
    "mins": 121,
+   "ok": true
+  },
+  "3skBIXS_nOE": {
+   "mins": null,
+   "ok": false
+  },
+  "b0uZNgAjzDg": {
+   "mins": 120,
    "ok": true
   },
   "w37pEcjRn34": {
@@ -1488,10 +1496,6 @@
    "mins": 120,
    "ok": true
   },
-  "ha0GuyBBgo4": {
-   "mins": null,
-   "ok": false
-  },
   "VUTPQYQYUjY": {
    "mins": 120,
    "ok": true
@@ -1501,10 +1505,6 @@
    "ok": true
   },
   "5eDTQA1q9C4": {
-   "mins": 240,
-   "ok": true
-  },
-  "ZEw9muuzzJc": {
    "mins": 240,
    "ok": true
   },
@@ -1724,6 +1724,10 @@
    "mins": 180,
    "ok": true
   },
+  "6rQzDoZmFec": {
+   "mins": 602,
+   "ok": true
+  },
   "Y4O2sVZaLwo": {
    "mins": null,
    "ok": false
@@ -1754,10 +1758,6 @@
   },
   "zQhh3SoVAd8": {
    "mins": 670,
-   "ok": true
-  },
-  "61zAt07N5us": {
-   "mins": 517,
    "ok": true
   },
   "w9EtqIMvpjI": {
@@ -2012,6 +2012,10 @@
    "mins": 112,
    "ok": true
   },
+  "eyZJZH7aVTY": {
+   "mins": 185,
+   "ok": true
+  },
   "7YBXJp5JKzQ": {
    "mins": 211,
    "ok": true
@@ -2030,10 +2034,6 @@
   },
   "xKkvgf-o7kY": {
    "mins": 208,
-   "ok": true
-  },
-  "kefmCPYURRQ": {
-   "mins": 182,
    "ok": true
   },
   "ElY9PY-Ir2M": {

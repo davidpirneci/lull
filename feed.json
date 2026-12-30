@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-29T13:34:17.051Z",
+ "updated": "2026-12-30T12:52:16.974Z",
  "items": [
+  {
+   "id": "CMqSWoiqB5o",
+   "title": "A Night Under the Stars",
+   "channel": "HALIDONMUSIC",
+   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
+   "station": "classical",
+   "published": "2026-12-30T12:00:18+00:00",
+   "mins": 128
+  },
+  {
+   "id": "8dXTkMPKxkk",
+   "title": "The Library of the Silver Pipes | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-30T11:00:19+00:00",
+   "mins": 182
+  },
+  {
+   "id": "2sJ9NCakNWk",
+   "title": "Deep Work Music At Sunset | Warm Ambient Electronic Music For Focus And Long Coding Sessions",
+   "channel": "Deep Citadel",
+   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
+   "station": "focus",
+   "published": "2026-12-29T13:56:32+00:00",
+   "mins": 131
+  },
   {
    "id": "pxLSTI8Yl-w",
    "title": "Flow State Deep Work | Coding Focus Music With Soft Piano In A Glass Office By The Sea",
@@ -39,7 +66,7 @@
   },
   {
    "id": "Km3mveRu_m4",
-   "title": "Music for Work — Deep Focus Mix for Programming, Coding",
+   "title": "a playlist to walk into 2027 like you own it",
    "channel": "Chill Music Lab",
    "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
    "station": "calm",
@@ -243,15 +270,6 @@
    "station": "focus",
    "published": "2026-12-24T13:01:38+00:00",
    "mins": 123
-  },
-  {
-   "id": "xKkvgf-o7kY",
-   "title": "The Library of the Carved Gate | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-24T11:00:39+00:00",
-   "mins": 208
   },
   {
    "id": "Ig9pi2z3iDY",
@@ -506,15 +524,6 @@
    "mins": 104
   },
   {
-   "id": "cwpMzaVTTrg",
-   "title": "Classical Music for Travelling | the ideal playlist for trips by car, plane, train and more!",
-   "channel": "HALIDONMUSIC",
-   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "station": "classical",
-   "published": "2026-12-16T12:00:14+00:00",
-   "mins": 131
-  },
-  {
    "id": "uSGZlWXPnHU",
    "title": "Deep Work Music At An Oceanfront Desk | Ambient Focus Beats For Coding And Writing",
    "channel": "Deep Citadel",
@@ -639,15 +648,6 @@
    "station": "calm",
    "published": "2026-12-10T23:59:49+00:00",
    "mins": 120
-  },
-  {
-   "id": "4Xb2-9_J0FY",
-   "title": "Deep Work Music For Focus - Ambient Concentration Music For Studying And Productivity",
-   "channel": "Deep Citadel",
-   "channelId": "UChaNBdDGVQVumA8HJ3HIPjg",
-   "station": "focus",
-   "published": "2026-12-09T13:56:27+00:00",
-   "mins": 121
   },
   {
    "id": "977UgXCWFog",
@@ -1428,6 +1428,10 @@
    "mins": 123,
    "ok": true
   },
+  "2sJ9NCakNWk": {
+   "mins": 131,
+   "ok": true
+  },
   "p8DrPdj-Jmk": {
    "mins": 110,
    "ok": true
@@ -1448,9 +1452,9 @@
    "mins": 123,
    "ok": true
   },
-  "4Xb2-9_J0FY": {
-   "mins": 121,
-   "ok": true
+  "Q8FFx7I2Fdo": {
+   "mins": null,
+   "ok": false
   },
   "3skBIXS_nOE": {
    "mins": null,
@@ -1465,10 +1469,6 @@
    "ok": false
   },
   "KmUTzMCHdy8": {
-   "mins": null,
-   "ok": false
-  },
-  "2kc1uOTaZIU": {
    "mins": null,
    "ok": false
   },
@@ -1964,6 +1964,10 @@
    "mins": 20,
    "ok": true
   },
+  "CMqSWoiqB5o": {
+   "mins": 128,
+   "ok": true
+  },
   "h90NqgT4gyI": {
    "mins": 197,
    "ok": true
@@ -1982,10 +1986,6 @@
   },
   "fHmNt9WyiX0": {
    "mins": 181,
-   "ok": true
-  },
-  "cwpMzaVTTrg": {
-   "mins": 131,
    "ok": true
   },
   "nVk6cGK4psE": {
@@ -2012,6 +2012,10 @@
    "mins": 112,
    "ok": true
   },
+  "8dXTkMPKxkk": {
+   "mins": 182,
+   "ok": true
+  },
   "eyZJZH7aVTY": {
    "mins": 185,
    "ok": true
@@ -2030,10 +2034,6 @@
   },
   "VKKd_tTwDk8": {
    "mins": 181,
-   "ok": true
-  },
-  "xKkvgf-o7kY": {
-   "mins": 208,
    "ok": true
   },
   "ElY9PY-Ir2M": {

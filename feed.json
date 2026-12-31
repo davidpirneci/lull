@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-30T12:52:16.974Z",
+ "updated": "2026-12-31T13:09:08.978Z",
  "items": [
+  {
+   "id": "aKujRgMvwZ4",
+   "title": "Flow State Deep Work Music | Warm Ambient Pads And Soft Piano For Coding And Ultra Focus",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-31T13:01:08+00:00",
+   "mins": 124
+  },
+  {
+   "id": "mBVEvTH0APg",
+   "title": "A Viennese New Year - Elegant Classical Music to Welcome 2027 | Mozart, Beethoven, Strauss...",
+   "channel": "Essential Classics",
+   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
+   "station": "classical",
+   "published": "2026-12-31T12:00:19+00:00",
+   "mins": 162
+  },
+  {
+   "id": "4iPhF0tuaIE",
+   "title": "The Library of the Star Chart | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2026-12-31T11:00:06+00:00",
+   "mins": 184
+  },
+  {
+   "id": "k-hmXMb0P2E",
+   "title": "Deep Work Music — Windows Across the Way to Code & Study (Pomodoro 25/5)",
+   "channel": "MERSO",
+   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
+   "station": "calm",
+   "published": "2026-12-31T10:05:40+00:00",
+   "mins": 120
+  },
+  {
+   "id": "N2x6fAz4mbA",
+   "title": "Espresso & Croissant — A Cozy Café Morning",
+   "channel": "Timeless Hour",
+   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
+   "station": "calm",
+   "published": "2026-12-31T05:15:35+00:00",
+   "mins": 22
+  },
+  {
+   "id": "PzNau1YQ8G4",
+   "title": "let your mind rest... (c418 music w/ rain sounds)",
+   "channel": "Drift Away Ambience",
+   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
+   "station": "minecraft",
+   "published": "2026-12-30T23:03:09+00:00",
+   "mins": 536
+  },
+  {
+   "id": "gvzEd46tquw",
+   "title": "never again",
+   "channel": "nobody",
+   "channelId": "UCHRx3w9GE3r-iqpvIKsTgeQ",
+   "station": "calm",
+   "published": "2026-12-30T18:00:22+00:00",
+   "mins": 22
+  },
+  {
+   "id": "8pMXUaIiqOA",
+   "title": "Flow State Deep Work | Warm Ambient Pads And Soft Piano At A Desk Above The River Valley",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2026-12-30T13:01:05+00:00",
+   "mins": 122
+  },
   {
    "id": "CMqSWoiqB5o",
    "title": "A Night Under the Stars",
@@ -227,15 +299,6 @@
    "mins": 128
   },
   {
-   "id": "qBBJXlLArS8",
-   "title": "Deep Work Music - Ultra Focus Music For Brain Power & Flow State Music 2026",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-25T13:01:35+00:00",
-   "mins": 122
-  },
-  {
    "id": "VxGvlX4G_zY",
    "title": "New Year's Eve Classical Music to Celebrate 2026 and the Beginning of 2027",
    "channel": "HALIDONMUSIC",
@@ -245,15 +308,6 @@
    "mins": 89
   },
   {
-   "id": "VKKd_tTwDk8",
-   "title": "The Library of the Sleeping Whale | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-25T11:00:39+00:00",
-   "mins": 181
-  },
-  {
    "id": "_8L1w4kUwhM",
    "title": "playlist to enter flowstate.",
    "channel": "Lucid State",
@@ -261,15 +315,6 @@
    "station": "focus",
    "published": "2026-12-25T09:32:37+00:00",
    "mins": 70
-  },
-  {
-   "id": "0d_WosSllYw",
-   "title": "Deep Work Music For Coding | Ultra Focus Music With Soft Piano And Warm Ambient Pads",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-24T13:01:38+00:00",
-   "mins": 123
   },
   {
    "id": "Ig9pi2z3iDY",
@@ -614,15 +659,6 @@
    "mins": 180
   },
   {
-   "id": "zQhh3SoVAd8",
-   "title": "a safe place for you to rest... (minecraft music w/ rain ambience)",
-   "channel": "Drift Away Ambience",
-   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
-   "station": "minecraft",
-   "published": "2026-12-12T17:16:06+00:00",
-   "mins": 670
-  },
-  {
    "id": "mkK79PIjFtc",
    "title": "Deep Work Music - Ambient Music For Focus And Deep Concentration At Work",
    "channel": "Deep Citadel",
@@ -630,15 +666,6 @@
    "station": "focus",
    "published": "2026-12-11T13:56:21+00:00",
    "mins": 123
-  },
-  {
-   "id": "BzXCzLo_oJM",
-   "title": "Christmas with Händel - Messiah, Hallelujah & Festive Baroque",
-   "channel": "Essential Classics",
-   "channelId": "UCohcCsF4Eon2BWj3_QD__YQ",
-   "station": "classical",
-   "published": "2026-12-11T13:06:10+00:00",
-   "mins": 112
   },
   {
    "id": "qAOzk1GISio",
@@ -677,15 +704,6 @@
    "mins": 660
   },
   {
-   "id": "HykL3YgMdtM",
-   "title": "Spinning Slowly — Espresso & Vinyl Jazz",
-   "channel": "Timeless Hour",
-   "channelId": "UCH5nq8uHs9I2fgzTmlOa75g",
-   "station": "calm",
-   "published": "2026-12-07T05:15:34+00:00",
-   "mins": 20
-  },
-  {
    "id": "ZqNb32CoR48",
    "title": "Macroblank - 黒い剣士",
    "channel": "Macroblank",
@@ -693,15 +711,6 @@
    "station": "macroblank",
    "published": "2026-12-04T19:10:36+00:00",
    "mins": 58
-  },
-  {
-   "id": "uIwByPKcnjM",
-   "title": "Deep Work Music — Lights on the Water to Code, Study & Work Without Looking Up",
-   "channel": "MERSO",
-   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
-   "station": "calm",
-   "published": "2026-12-04T11:30:09+00:00",
-   "mins": 180
   },
   {
    "id": "TiYQdSs7sV0",
@@ -911,15 +920,6 @@
    "mins": 120
   },
   {
-   "id": "Jt3JydNhUjo",
-   "title": "forget the pain",
-   "channel": "nobody",
-   "channelId": "UCHRx3w9GE3r-iqpvIKsTgeQ",
-   "station": "calm",
-   "published": "2026-10-17T18:00:23+00:00",
-   "mins": 26
-  },
-  {
    "id": "uqnY7Xsy1vk",
    "title": "Macroblank - 夢の中に現れた",
    "channel": "Macroblank",
@@ -963,15 +963,6 @@
    "station": "focus",
    "published": "2026-09-27T12:34:55+00:00",
    "mins": 98
-  },
-  {
-   "id": "PRGjvbhvbsE",
-   "title": "Deep Concentration - Soft Piano Session for Study, Deep Work & Focus",
-   "channel": "Giuseppe Centonze",
-   "channelId": "UCiNpDDZ51Yz5qjma43107wg",
-   "station": "calm",
-   "published": "2026-09-21T07:00:22+00:00",
-   "mins": 123
   },
   {
    "id": "VyyiGNN9Cx0",
@@ -1404,6 +1395,14 @@
    "mins": 67,
    "ok": true
   },
+  "aKujRgMvwZ4": {
+   "mins": 124,
+   "ok": true
+  },
+  "8pMXUaIiqOA": {
+   "mins": 122,
+   "ok": true
+  },
   "pxLSTI8Yl-w": {
    "mins": 122,
    "ok": true
@@ -1418,14 +1417,6 @@
   },
   "i9895sOnonw": {
    "mins": 122,
-   "ok": true
-  },
-  "qBBJXlLArS8": {
-   "mins": 122,
-   "ok": true
-  },
-  "0d_WosSllYw": {
-   "mins": 123,
    "ok": true
   },
   "2sJ9NCakNWk": {
@@ -1724,6 +1715,10 @@
    "mins": 180,
    "ok": true
   },
+  "PzNau1YQ8G4": {
+   "mins": 536,
+   "ok": true
+  },
   "6rQzDoZmFec": {
    "mins": 602,
    "ok": true
@@ -1746,18 +1741,6 @@
   },
   "aG_ZviaQgSw": {
    "mins": 536,
-   "ok": true
-  },
-  "hf6WGMeC39Y": {
-   "mins": null,
-   "ok": false
-  },
-  "xcwaQmA3sWc": {
-   "mins": null,
-   "ok": false
-  },
-  "zQhh3SoVAd8": {
-   "mins": 670,
    "ok": true
   },
   "w9EtqIMvpjI": {
@@ -1812,6 +1795,10 @@
    "mins": 0,
    "ok": false
   },
+  "YcF-011JOhk": {
+   "mins": null,
+   "ok": false
+  },
   "9cPwzlF6JsI": {
    "mins": 122,
    "ok": true
@@ -1830,10 +1817,6 @@
   },
   "3Buh0dEmhbM": {
    "mins": 122,
-   "ok": true
-  },
-  "PRGjvbhvbsE": {
-   "mins": 123,
    "ok": true
   },
   "2BSNVKMy57A": {
@@ -1860,6 +1843,10 @@
    "mins": 120,
    "ok": true
   },
+  "k-hmXMb0P2E": {
+   "mins": 120,
+   "ok": true
+  },
   "VFzctILZYYY": {
    "mins": 180,
    "ok": true
@@ -1878,10 +1865,6 @@
   },
   "977UgXCWFog": {
    "mins": 168,
-   "ok": true
-  },
-  "uIwByPKcnjM": {
-   "mins": 180,
    "ok": true
   },
   "Km3mveRu_m4": {
@@ -1912,6 +1895,10 @@
    "mins": 177,
    "ok": true
   },
+  "gvzEd46tquw": {
+   "mins": 22,
+   "ok": true
+  },
   "V7XgOBYf3LQ": {
    "mins": 37,
    "ok": true
@@ -1932,8 +1919,8 @@
    "mins": 24,
    "ok": true
   },
-  "Jt3JydNhUjo": {
-   "mins": 26,
+  "N2x6fAz4mbA": {
+   "mins": 22,
    "ok": true
   },
   "WmtZPmDcxTA": {
@@ -1954,14 +1941,6 @@
   },
   "QxilLL4VIYw": {
    "mins": 22,
-   "ok": true
-  },
-  "YLEuSJ4-ZOI": {
-   "mins": 19,
-   "ok": false
-  },
-  "HykL3YgMdtM": {
-   "mins": 20,
    "ok": true
   },
   "CMqSWoiqB5o": {
@@ -1988,6 +1967,10 @@
    "mins": 181,
    "ok": true
   },
+  "mBVEvTH0APg": {
+   "mins": 162,
+   "ok": true
+  },
   "nVk6cGK4psE": {
    "mins": 143,
    "ok": true
@@ -2008,8 +1991,8 @@
    "mins": 133,
    "ok": true
   },
-  "BzXCzLo_oJM": {
-   "mins": 112,
+  "4iPhF0tuaIE": {
+   "mins": 184,
    "ok": true
   },
   "8dXTkMPKxkk": {
@@ -2030,10 +2013,6 @@
   },
   "Y4w3fFAfkV0": {
    "mins": 216,
-   "ok": true
-  },
-  "VKKd_tTwDk8": {
-   "mins": 181,
    "ok": true
   },
   "ElY9PY-Ir2M": {

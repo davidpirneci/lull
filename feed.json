@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31T13:09:08.978Z",
+ "updated": "2027-01-01T13:41:34.454Z",
  "items": [
+  {
+   "id": "lKLzDQTOFj4",
+   "title": "Ambient Focus Music For Deep Work | Soft Piano And Warm Pads In A Glass Garden Office",
+   "channel": "Focus State",
+   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
+   "station": "focus",
+   "published": "2027-01-01T13:01:04+00:00",
+   "mins": 122
+  },
+  {
+   "id": "0Y_2X5sGBuQ",
+   "title": "Beethoven: Complete String Quartets",
+   "channel": "HALIDONMUSIC",
+   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
+   "station": "classical",
+   "published": "2027-01-01T12:00:06+00:00",
+   "mins": 521
+  },
+  {
+   "id": "YjVqVUcktyA",
+   "title": "The Library of the Silent Sage | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2027-01-01T11:00:18+00:00",
+   "mins": 182
+  },
+  {
+   "id": "xmMk_D0cvuU",
+   "title": "music to enter flowstate.",
+   "channel": "Lucid State",
+   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
+   "station": "focus",
+   "published": "2027-01-01T09:45:33+00:00",
+   "mins": 70
+  },
   {
    "id": "aKujRgMvwZ4",
    "title": "Flow State Deep Work Music | Warm Ambient Pads And Soft Piano For Coding And Ultra Focus",
@@ -272,24 +308,6 @@
    "mins": 110
   },
   {
-   "id": "i9895sOnonw",
-   "title": "Deep Work Music For Coding | Warm Ambient Pads And Soft Piano In An Underwater Office",
-   "channel": "Focus State",
-   "channelId": "UCv-5lXzHSXqDuuSIEGZFE-g",
-   "station": "focus",
-   "published": "2026-12-26T13:00:58+00:00",
-   "mins": 122
-  },
-  {
-   "id": "Y4w3fFAfkV0",
-   "title": "The Library of the Bronze Rings | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-26T11:00:26+00:00",
-   "mins": 216
-  },
-  {
    "id": "ZOQ-LImuUWo",
    "title": "Cold Outside, Calm Inside | Deep Chill Music for Work",
    "channel": "Chill Music Lab",
@@ -300,7 +318,7 @@
   },
   {
    "id": "VxGvlX4G_zY",
-   "title": "New Year's Eve Classical Music to Celebrate 2026 and the Beginning of 2027",
+   "title": "Classical Music for New Year's Day | Celebrate 2026 and the Beginning of 2027",
    "channel": "HALIDONMUSIC",
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
@@ -497,15 +515,6 @@
    "mins": 145
   },
   {
-   "id": "fHmNt9WyiX0",
-   "title": "Baroque Choral Music | Bach, Handel, Purcell, Biber, Palestrina",
-   "channel": "HALIDONMUSIC",
-   "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
-   "station": "classical",
-   "published": "2026-12-18T12:00:19+00:00",
-   "mins": 181
-  },
-  {
    "id": "0JJTWGf1Dmo",
    "title": "Windows96 - A.M.",
    "channel": "Windows96",
@@ -522,15 +531,6 @@
    "station": "calm",
    "published": "2026-12-17T14:33:40+00:00",
    "mins": 154
-  },
-  {
-   "id": "ts2rMtoz8iQ",
-   "title": "the playlist to actually enter flowstate.",
-   "channel": "Lucid State",
-   "channelId": "UCkrpBFL5miFV1x6f3f07sMg",
-   "station": "focus",
-   "published": "2026-12-17T07:32:38+00:00",
-   "mins": 67
   },
   {
    "id": "YhH8zH9iFZ0",
@@ -1371,6 +1371,10 @@
   }
  ],
  "checked": {
+  "xmMk_D0cvuU": {
+   "mins": 70,
+   "ok": true
+  },
   "U8HobdAqDA8": {
    "mins": 70,
    "ok": true
@@ -1391,8 +1395,8 @@
    "mins": 68,
    "ok": true
   },
-  "ts2rMtoz8iQ": {
-   "mins": 67,
+  "lKLzDQTOFj4": {
+   "mins": 122,
    "ok": true
   },
   "aKujRgMvwZ4": {
@@ -1413,10 +1417,6 @@
   },
   "pZt3nJZf-i8": {
    "mins": 125,
-   "ok": true
-  },
-  "i9895sOnonw": {
-   "mins": 122,
    "ok": true
   },
   "2sJ9NCakNWk": {
@@ -1443,6 +1443,10 @@
    "mins": 123,
    "ok": true
   },
+  "k_dCzAP-HUs": {
+   "mins": null,
+   "ok": false
+  },
   "Q8FFx7I2Fdo": {
    "mins": null,
    "ok": false
@@ -1456,10 +1460,6 @@
    "ok": true
   },
   "w37pEcjRn34": {
-   "mins": null,
-   "ok": false
-  },
-  "KmUTzMCHdy8": {
    "mins": null,
    "ok": false
   },
@@ -1943,6 +1943,10 @@
    "mins": 22,
    "ok": true
   },
+  "0Y_2X5sGBuQ": {
+   "mins": 521,
+   "ok": true
+  },
   "CMqSWoiqB5o": {
    "mins": 128,
    "ok": true
@@ -1961,10 +1965,6 @@
   },
   "9iewx5J_8YM": {
    "mins": 144,
-   "ok": true
-  },
-  "fHmNt9WyiX0": {
-   "mins": 181,
    "ok": true
   },
   "mBVEvTH0APg": {
@@ -1991,6 +1991,10 @@
    "mins": 133,
    "ok": true
   },
+  "YjVqVUcktyA": {
+   "mins": 182,
+   "ok": true
+  },
   "4iPhF0tuaIE": {
    "mins": 184,
    "ok": true
@@ -2009,10 +2013,6 @@
   },
   "JWbclqmz1BI": {
    "mins": 207,
-   "ok": true
-  },
-  "Y4w3fFAfkV0": {
-   "mins": 216,
    "ok": true
   },
   "ElY9PY-Ir2M": {

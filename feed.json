@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T13:41:34.454Z",
+ "updated": "2027-01-02T12:16:45.499Z",
  "items": [
+  {
+   "id": "POAXgxDuevI",
+   "title": "Deep Work Music — Slow Morning to Code, Study & Ease Into the Day",
+   "channel": "MERSO",
+   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
+   "station": "calm",
+   "published": "2027-01-02T11:00:31+00:00",
+   "mins": 180
+  },
+  {
+   "id": "Y4FAvTaaNmA",
+   "title": "The Library of the Moon Dial | classical music for deep work, no lyrics",
+   "channel": "Study Sanctuary",
+   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
+   "station": "classical",
+   "published": "2027-01-02T11:00:02+00:00",
+   "mins": 209
+  },
+  {
+   "id": "yRv35oTHHGI",
+   "title": "give yourself some time... (minecraft music w/ fire, rain)",
+   "channel": "Drift Away Ambience",
+   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
+   "station": "minecraft",
+   "published": "2027-01-02T01:20:01+00:00",
+   "mins": 551
+  },
+  {
+   "id": "Xln0mF8L3Nw",
+   "title": "Stargates | Meditative Cosmic Ambient Music - Beyond the Stars We Know",
+   "channel": "Astral Ambience",
+   "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
+   "station": "calm",
+   "published": "2027-01-01T15:29:50+00:00",
+   "mins": 300
+  },
   {
    "id": "lKLzDQTOFj4",
    "title": "Ambient Focus Music For Deep Work | Soft Piano And Warm Pads In A Glass Garden Office",
@@ -281,15 +317,6 @@
    "mins": 125
   },
   {
-   "id": "JWbclqmz1BI",
-   "title": "The Library of the Mapmaker's Wall | classical music for deep work, no lyrics",
-   "channel": "Study Sanctuary",
-   "channelId": "UCDzwgCBRXRitUidXbRPdAzg",
-   "station": "classical",
-   "published": "2026-12-27T11:00:06+00:00",
-   "mins": 207
-  },
-  {
    "id": "37CC1qGsCMQ",
    "title": "take care of it tomorrow... (minecraft music w/ rain, water)",
    "channel": "Drift Away Ambience",
@@ -318,7 +345,7 @@
   },
   {
    "id": "VxGvlX4G_zY",
-   "title": "Classical Music for New Year's Day | Celebrate 2026 and the Beginning of 2027",
+   "title": "Strauss Viennese Dances: Waltzes, Polkas, Marches & more | Classical Music of Johann Strauss I & II",
    "channel": "HALIDONMUSIC",
    "channelId": "UCyOfqgtsQaM3S-VZnsYnHjQ",
    "station": "classical",
@@ -459,15 +486,6 @@
    "station": "focus",
    "published": "2026-12-20T07:32:05+00:00",
    "mins": 71
-  },
-  {
-   "id": "aG_ZviaQgSw",
-   "title": "don't stay up any longer... (minecraft music w/ fire, snow)",
-   "channel": "Drift Away Ambience",
-   "channelId": "UCLxbf-HtFL9iaktjrQwRm5g",
-   "station": "minecraft",
-   "published": "2026-12-19T20:19:32+00:00",
-   "mins": 536
   },
   {
    "id": "jYemDkqOniU",
@@ -677,15 +695,6 @@
    "mins": 120
   },
   {
-   "id": "977UgXCWFog",
-   "title": "Deep Work Music — Rain on the Glass to Code, Study & Stay Until It Clears",
-   "channel": "MERSO",
-   "channelId": "UClgFS59KISpW3fPprHJF0Yw",
-   "station": "calm",
-   "published": "2026-12-09T10:44:49+00:00",
-   "mins": 168
-  },
-  {
    "id": "VUTPQYQYUjY",
    "title": "THE BLACK VALLEY — Dark Winter Ambient Music for Deep Focus",
    "channel": "Ambient Outpost",
@@ -837,15 +846,6 @@
    "station": "calm",
    "published": "2026-11-16T08:00:07+00:00",
    "mins": 124
-  },
-  {
-   "id": "tbsT4nsT5mk",
-   "title": "Serene Night | Calming Ambient Music - Where the Mountains Meet the Stars",
-   "channel": "Astral Ambience",
-   "channelId": "UCQs7jM5OpW_Ns2ZWZxnxPMw",
-   "station": "calm",
-   "published": "2026-11-12T19:22:17+00:00",
-   "mins": 120
   },
   {
    "id": "Vo6dL_Ub77g",
@@ -1471,10 +1471,6 @@
    "mins": null,
    "ok": false
   },
-  "Dq-Rq60gaPc": {
-   "mins": null,
-   "ok": false
-  },
   "dBRru_Ag68w": {
    "mins": 120,
    "ok": true
@@ -1715,6 +1711,10 @@
    "mins": 180,
    "ok": true
   },
+  "yRv35oTHHGI": {
+   "mins": 551,
+   "ok": true
+  },
   "PzNau1YQ8G4": {
    "mins": 536,
    "ok": true
@@ -1737,10 +1737,6 @@
   },
   "gzG1TsELPXM": {
    "mins": 645,
-   "ok": true
-  },
-  "aG_ZviaQgSw": {
-   "mins": 536,
    "ok": true
   },
   "w9EtqIMvpjI": {
@@ -1819,6 +1815,10 @@
    "mins": 122,
    "ok": true
   },
+  "Xln0mF8L3Nw": {
+   "mins": 300,
+   "ok": true
+  },
   "2BSNVKMy57A": {
    "mins": 120,
    "ok": true
@@ -1839,8 +1839,8 @@
    "mins": 120,
    "ok": true
   },
-  "tbsT4nsT5mk": {
-   "mins": 120,
+  "POAXgxDuevI": {
+   "mins": 180,
    "ok": true
   },
   "k-hmXMb0P2E": {
@@ -1861,10 +1861,6 @@
   },
   "k5bemX7zmRA": {
    "mins": 180,
-   "ok": true
-  },
-  "977UgXCWFog": {
-   "mins": 168,
    "ok": true
   },
   "Km3mveRu_m4": {
@@ -1991,6 +1987,10 @@
    "mins": 133,
    "ok": true
   },
+  "Y4FAvTaaNmA": {
+   "mins": 209,
+   "ok": true
+  },
   "YjVqVUcktyA": {
    "mins": 182,
    "ok": true
@@ -2009,10 +2009,6 @@
   },
   "7YBXJp5JKzQ": {
    "mins": 211,
-   "ok": true
-  },
-  "JWbclqmz1BI": {
-   "mins": 207,
    "ok": true
   },
   "ElY9PY-Ir2M": {
